@@ -1,7 +1,7 @@
 #### _(where `_` is the name of your demo)..._
 ---
 
-### Enable hosting of a demo on gh-pages
+### Enable live demo hosting on gh-pages
 1. Add `deployJs` function to `Build_Demo.kts`:
 ```kotlin
 object _DemoJs : JsModule(File("Shell/js"), name = "_DemoJs") {
@@ -27,5 +27,5 @@ object _DemoJs : JsModule(File("Shell/js"), name = "_DemoJs") {
    _after gh-pages is enabled, github will make an auto-commit to the remote repo for an auto-generated CNAME_
 6. Wait for the magic of DNS to update and enjoy!
 
-### Find the custom url of where a demo is hosted
+### Find the custom url of a live demo
 1. Go to `https://github.com/PolyForest/_Demo/blob/master/docs/CNAME` for the demo repo.
