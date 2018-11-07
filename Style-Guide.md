@@ -19,3 +19,5 @@ init {
 // ...Companion Object
 }
 ```
+
+This still contains tips that belong on a cheatsheet and will be split out to its own separate page when it grows.
