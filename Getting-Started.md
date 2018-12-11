@@ -34,7 +34,7 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
 4.  Click `OK`.
 5.  Project should sync and a Gradle toolbar should appear in the rightmost tool tray.
 
-_If you experience an afterEvaluate error in the sync output or see red waves under some modules in the Gradle toolbar, these are known and do not affect the functionality of build output._
+_If you experience an afterEvaluate error in the sync output or resolution errors accompanied by red waves under some modules in the Gradle toolbar, these are known and do not affect the functionality of build output._
 
 ### Running Gradle Tasks
 There are many ways to run Gradle tasks.  Below is just one way, so feel free to consult Intellij's documentation for this.
@@ -74,3 +74,8 @@ When importing a gradle project, if you get this error, it means the project's J
 4.  Restart Intellij.
 5.  Follow directions in [Import Gradle Project](#import-gradle-project).
 
+### Loads of `Problems` in Project Structure
+While this will not affect your build, this can be annoying and is usually due to not having a Kotlin SDK setup before importing a Gradle project.  Below is the quickest way to make your IDE happy.
+
+1.  Follow directions in [Install Kotlin SDK](#install-kotlin-sdk).
+2.  Restart Intellij.
