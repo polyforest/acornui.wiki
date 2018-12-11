@@ -12,10 +12,17 @@ Under Construction...
 - Follow any remaining setup instructions provided by build and re-run 'runJvm' gradle task.
 
 ### Install Kotlin SDK
-TBD
+1. Via File > Project Structure > SDKs...
+2. Click the + icon.
+3. Select Kotlin SDK.
 
 ### Download & Install OpenJDK 1.8
-TBD
+The Poly Forest team uses the Zulu distribution for development.
+1.  [Download and install 1.8 for your platform](https://www.azul.com/downloads/zulu/).
+2.  In Intellij, via File > Project Structure > SDKs...
+3.  Click the + icon.
+4.  Select JDK.
+5.  In the file dialog, browse to select the root directory of your zulu OpenJDK installation.
 
 ### Import Gradle Project
 TBD
