@@ -52,10 +52,13 @@ There are several ways to run a task in debug, but two that really matter.
 
 When running a Gradle task, Intellij will auto-generate a temporary run/debug configuration based on the Gradle configuration template.
 
-After running a Gradle task, one can select the debug button for the auto-generated configuration that just ran, or one can right click the task in the Gradle toolbar and select to run it as debug.
+
+*   After running a Gradle task, one can select the debug button for the auto-generated configuration that just ran.
+*   Right click the task in the Gradle toolbar and select to run it as debug.
 
 According to Intellij, the second method can sometimes work on forked processes where the first method might fail.
 
+-----
 If breakpoints in Gradle core code are desired, ensure that the `all` distribution was retrieved in your `gradle/gradle-wrapper.properties` file (this is the default).
 
 There is a known limitation right now that the debugger will not stop on breakpoints set on top level elements in kotlin scripts.  A common work around is to temporarily embed what is being debugged in an object declaration.
