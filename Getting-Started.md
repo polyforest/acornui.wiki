@@ -8,7 +8,7 @@ Under Construction...
     ...see [Download & Install OpenJDK](#download-&-install-openjdk)
 - Import/link the Gradle project using custom task wrapper.  
 ...see [Import Gradle Project](#import-gradle-project)
-- Run `runJvm` gradle task.
+- Run `runJvm` gradle task.  
 ...see [Running a Gradle Task](#running-gradle-tasks)
 - Follow any remaining setup instructions provided by build and re-run `runJvm` gradle task.
 
@@ -31,8 +31,34 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
 2.  Click the `Import Gradle project` link in the event log.
 3.  In the `Import Module from Gradle` dialog, select `Use gradle 'wrapper' task configuration`.
 4.  Click `OK`.
-5.  Project should sync and a Gradle toolbar should appear in the rightmost tool tray.  
+5.  Project should sync and a Gradle toolbar should appear in the rightmost tool tray.
+
 _If you experience an afterEvaluate error in the sync output or see red waves under some modules in the Gradle toolbar, these are known and do not affect the functionality of build output._
+
+### Running Gradle Tasks
+There are many ways to run Gradle tasks.  Below is just one way, so feel free to consult Intellij's documentation for this.
+
+In Poly Forest supported builds, relevant tasks have been put into groups prefixed with `pf.` on the root project module.
+
+To run the `runJvm` task...
+1.  Open the Gradle toolbar menu to the right.
+2.  Expand the menu item (module) that says `(root)` next to it.
+3.  Expand the `Tasks` sub-menu.
+4.  Expand the `pf.application` group.
+5.  Double-click `runJvm`
+
+#### Running in Debug
+There are several ways to run a task in debug, but two that really matter.
+
+When running a Gradle task, Intellij will auto-generate a temporary run/debug configuration based on the Gradle configuration template.
+
+After running a Gradle task, one can select the debug button for the auto-generated configuration that just ran, or one can right click the task in the Gradle toolbar and select to run it as debug.
+
+According to Intellij, the second method can sometimes work on forked processes where the first method might fail.
+
+If breakpoints in Gradle core code are desired, ensure that the `all` distribution was retrieved in your `gradle/gradle-wrapper.properties` file (this is the default).
+
+There is a known limitation right now that the debugger will not stop on breakpoints set on top level elements in kotlin scripts.  A common work around is to temporarily embed what is being debugged in an object declaration.
 
 ## Troubleshooting
 TBD
