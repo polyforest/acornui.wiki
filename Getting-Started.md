@@ -1,4 +1,5 @@
-Under Construction...
+# Setting Up a New Project
+TBD
 
 # With Demos
 - In Intellij, Open the text-demo project root directory and ensure the following:
