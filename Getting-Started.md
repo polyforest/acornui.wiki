@@ -25,6 +25,7 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
 3.  Click the `+` icon.
 4.  Select `JDK`.
 5.  In the file dialog, browse to select the root directory of your zulu OpenJDK installation.
+6.  Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
 
 ### Import Gradle Project
 1.  Click the event log in the lower right corner of the IDE (speech bubble icon).
@@ -59,9 +60,17 @@ When running a Gradle task, Intellij will auto-generate a temporary run/debug co
 According to Intellij, the second method can sometimes work on forked processes where the first method might fail.
 
 -----
-If breakpoints in Gradle core code are desired, ensure that the `all` distribution was retrieved in your `gradle/gradle-wrapper.properties` file (this is the default).
+If breakpoints in Gradle core code are desired, ensure that the `all` distribution was retrieved in the `gradle/gradle-wrapper.properties` file (this is the default).
 
 There is a known limitation right now that the debugger will not stop on breakpoints set on top level elements in kotlin scripts.  A common work around is to temporarily embed what is being debugged in an object declaration.
 
 ## Troubleshooting
-TBD
+### Gradle JVM Option is incorrect
+When importing a gradle project, if you get this error, it means the project's JDK was not setup before importing the project.
+
+1.  Click `OK` to clear the error.
+2.  Click `Cancel` to cancel the Gradle Import.
+3.  Follow directions in [Download & Install OpenJDK](#download-&-install-openjdk).
+4.  Restart Intellij.
+5.  Follow directions in [Import Gradle Project](#import-gradle-project).
+
