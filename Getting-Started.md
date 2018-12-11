@@ -88,3 +88,9 @@ While this will not affect your build, this can be annoying and is usually due t
 
 1.  Follow directions in [Install Kotlin SDK](#install-kotlin-sdk).
 2.  Restart Intellij.
+
+### Unable to get Gradle home directory
+Sometimes, when opening a build.gradle.kts file, "Unable to get Gradle home directory" error is given at the top of the file momentarily, even if the project was never configured using a local installed gradle distribution.
+
+1.  Close all project files in Intellij.
+2.  `File > Invalidate Caches / Restart`
