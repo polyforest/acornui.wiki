@@ -1,8 +1,16 @@
 # Setting Up a New Project
-TBD
+- [Clone AcornUi](https://github.com/polyforest/acornui.git).
+- Open a terminal at the root directory of the `acornui` project.
+- Run the `newProject` task...
+    - Windows: `gradlew.bat newProject`
+    - MAC & *nix:  `./gradlew newProject`
+- Follow the prompts and then proceed with setting up the new project in Intellij via [instructions for demo projects](#with-demos)
+
+_`newProject` task will not be enabled until it is ready for public use_
 
 # With Demos
-- In Intellij, Open the text-demo project root directory and ensure the following:
+These instructions can be used for any project that needs to be setup in Intellij.
+- In Intellij, Open the project's root directory and ensure the following:
     - Via `File > Project Structure > SDKs | Kotlin SDK` is listed.  
     ...see [Install Kotlin SDK](#install-kotlin-sdk)
     - Via `File > Project Structure > Project | Project SDK` is `1.8`.  
