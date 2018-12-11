@@ -48,7 +48,7 @@ _If you experience an afterEvaluate error in the sync output or resolution error
 ### Running Gradle Tasks
 There are many ways to run Gradle tasks.  Below is just one way, so feel free to consult Intellij's documentation for this.
 
-In Poly Forest supported builds, relevant tasks have been put into groups prefixed with `pf.` on the root project module.
+In Poly Forest supported builds, relevant tasks have been put into groups prefixed with `.pf.` on the root project module.
 
 To run the `runJvm` task...
 1.  Open the Gradle toolbar menu to the right.
