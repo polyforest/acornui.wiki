@@ -1,4 +1,4 @@
-# ![Acorn UI](images/acornUiLogo64.png "Acorn UI") Acorn UI
+# ![Acorn UI](images/acornUiLogoText100.png "Acorn UI")
 
 
 
