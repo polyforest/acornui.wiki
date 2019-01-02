@@ -1,4 +1,11 @@
 # Setting Up a New Project
+
+## Install Intellij IDEA
+_(Optional / Recommended)_
+- [Download Ultimate](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac)
+- [Download Community](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC)
+
+## Create Acorn UI project
 - [Clone AcornUi](https://github.com/polyforest/acornui.git).
 - Open a terminal at the root directory of the `acornui` project.
 - Run the `newProject` task...
@@ -8,7 +15,7 @@
 
 _`newProject` task will not be enabled until it is ready for public use_
 
-# With Demos
+## With Demos
 These instructions can be used for any project that needs to be setup in Intellij.
 - In Intellij, Open the project's root directory and ensure the following:
     - Via `File > Project Structure > SDKs | Kotlin SDK` is listed.  
