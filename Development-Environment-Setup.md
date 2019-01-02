@@ -1,5 +1,0 @@
-# Windows
-TBD
-
-# MAC
-TBD
