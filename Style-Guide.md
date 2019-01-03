@@ -95,6 +95,10 @@ class Foo {
 ```  
 
 ## Copy
+
+Copying data is typically exposed in the read-only interface to data. 
+The shallow `copy` method is consistent with Kotlin data classes' [generated method](https://kotlinlang.org/docs/reference/data-classes.html).
+
 ```kotlin
 // Shallow copy
 fun copy(): T
@@ -103,16 +107,28 @@ fun copy(): T
 fun clone(): T
 ```
 
-### Init Blocks
+# Class Syntax Structure
+
 ```kotlin
-class Foo {
-    // ...Properties
-    // ...Functions
+class Foo(owner: Owned) : UiComponent(owner) {
+
+    // ... Properties
     
     init {
         // Init blocks come after properties declarations.  
     }
     
-    // ...Companion Object
+    // ... Functions
+    
+    companion object
 }
+
+// DSL:
+
+fun Owned.foo(init: ComponentInit<Foo>): Foo {
+    val f = Foo(this)
+    f.init()
+    return f
+}
+
 ```
