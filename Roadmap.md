@@ -18,10 +18,10 @@ Acorn UI borrows the same conventions as [Kotlin](https://kotlinlang.org/docs/re
 
 While Acorn UI is in pre-alpha state, everything is considered to be in the _moving fast_ state.  As we move toward a release and fill out documentation and examples, we will start to mark features and classes with these tags, based on how much exposure they have had to production applications.
 
-##2019 Q1-Q2
+## 2019 Q1-Q2
 
 The first half of 2019 we are focusing on usability. This includes documentation, build scaffolding, examples, a new project setup tool, and formalizing the Acorn UI codebase.
 
-##2019 Q3-Q4
+## 2019 Q3-Q4
 
 The second half of 2019 we will be focusing on expanding our supported platforms such as native mobile and WebASM. 
