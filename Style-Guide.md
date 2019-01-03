@@ -60,16 +60,19 @@ Examples:
 ```kotlin
 class Foo {
     
+    /**
+     * Private/protected internal state is read-write.
+     */
     private val _boundingBox = Rectangle()
     
     /**
-     * Dependent output variables are read-only.
+     * Output values are read-only.
      */
     val boundingBox: RectangleRo
         get() = _boundingBox
     
     /**
-     * Independent input variables are read-only.
+     * Independent input arguments are read-only.
      */
     fun setPosition(value: Vector2Ro) {
         _boundingBox.x = value.x
@@ -77,7 +80,7 @@ class Foo {
     }    
         
     /**
-     * Independent input variables are read-only.
+     * Independent input arguments are read-only.
      */
     fun setSize(value: BoundsRo) {
         _boundingBox.width = value.width
