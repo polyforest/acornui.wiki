@@ -1,6 +1,6 @@
 Acorn uses quite a few conventions.  Below is a list that is still being built.  Those considering contributing should read this before submitting a pull request.
 
-#Allocation
+# Allocation
 
 Acorn UI supports several different types of platforms, not all of which support elimination of short-term object memory allocation. Therefore, code within the main application loop (this includes animation, validation, and rendering), should not cause allocation. This means understanding which kotlin APIs cause allocation and which do not. 
 
