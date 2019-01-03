@@ -1,4 +1,4 @@
-# ![Acorn UI](images/acornUiLogoText100.png "Acorn UI")
+# ![Acorn UI](images/acornUiLogoText100.png "Acorn UI") ![Pre-alpha](images/PreAlpha.png "Acorn UI")
 
 Acorn UI is a framework for developing rich, cross-platform applications and games.
  
