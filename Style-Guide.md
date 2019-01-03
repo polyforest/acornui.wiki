@@ -44,17 +44,63 @@ list.forEach { ... } // Not ok, constructs an Iterator.
 list.forEach2 { ... } // Ok, an Acorn UI extension without allocation. 
 ```
 
-Within the Acorn UI source code you may see other techniques such as object pooling, or Clearable temporary objects.
+Within the Acorn UI source code you may see other techniques such as object pooling, or `Clearable` temporary objects.
  
 
 # Data
 
-Acorn UI follows strict policies around data mutability.  
+## Mutability
 
-### Copy
+Acorn UI follows strict policies around mutability. Data objects representing things such as service responses are always immutable, and data objects representing structures used within the main loop always have a read-only interface to it as indicated by an `Ro` suffix.  Such as `Rectangle` and `RectangleRo`. The `RectangleRo` interface represents the methods that can be done to `Rectangle` that do not result in a state change. 
+
+This makes APIs more clear about what objects are safe to manipulate.
+
+Examples:
+
 ```kotlin
-fun copy(): T  // Shallow copy
-fun clone(): T // Deep copy
+class Foo {
+    
+    private val _boundingBox = Rectangle()
+    
+    /**
+     * Dependent output variables are read-only.
+     */
+    val boundingBox: RectangleRo
+        get() = _boundingBox
+    
+    /**
+     * Independent input variables are read-only.
+     */
+    fun setPosition(value: Vector2Ro) {
+        _boundingBox.x = value.x
+        _boundingBox.y = value.x
+    }    
+        
+    /**
+     * Independent input variables are read-only.
+     */
+    fun setSize(value: BoundsRo) {
+        _boundingBox.width = value.width
+        _boundingBox.height = value.height
+    }
+    
+    /**
+     * Dependent output arguments are read-write. 
+     */
+    fun calculateDirection(out: Vector2) {
+        out.set(1f, 2f)
+    }
+
+}
+```  
+
+## Copy
+```kotlin
+// Shallow copy
+fun copy(): T
+
+// Deep copy
+fun clone(): T
 ```
 
 ### Init Blocks
