@@ -64,6 +64,9 @@ vGroup {
     // It is up to that element container how or if the button is then added to the
     // display hierarchy.  
     +button()
+
+    // The same thing:
+    addElement(button())
 }
 ```
 
