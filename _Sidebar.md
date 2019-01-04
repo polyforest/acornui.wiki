@@ -8,6 +8,10 @@
      * [[Validation]]
      * [[Display Hierarchy]]
      * [[Styling]]
+   * Managers
+     * [[Interactivity Manager]]
+     * [[Focus Manager]]
+     * [[Pop-up Manager]]
    * [[Components]]
      * [[Button]]
      * [[Calendar]]
