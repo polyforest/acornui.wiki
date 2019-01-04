@@ -3,7 +3,7 @@
  * **Developer's Guide**
    * [[Getting Started]]
    * [[Building Views]]
-   * [[Acorn UI Architecture]]
+   * Acorn UI Architecture
      * [[Application]]
      * [[Dependency Injection]]
      * [[UI Components]]
