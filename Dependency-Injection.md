@@ -1,5 +1,3 @@
-## Dependency Injection
-
 Acorn UI uses a very simple approach to dependency injection. There is a dependency injector, which is a map of interfaces to implementations, and that injector is passed as a constructor argument to all classes that require it. 
 
 This approach means that components do not require an "initialization phase", and all required dependencies are available during construction. 
