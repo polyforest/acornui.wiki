@@ -6,7 +6,7 @@ Acorn UI has a robust suite of [[Components]] out of the box, but more important
 
 A UiComponent has the following parts:
 * [Lifecycle](#lifecycle)
-* [[Lifecycle|UI Components#Lifecycle]]
+* [[Validation]]
 
 ## Lifecycle
 
