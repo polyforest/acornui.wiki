@@ -26,6 +26,8 @@ Tree relationships in Acorn UI are typically represented using a [Parent](https:
 
 In the Display Hierarchy, [Container](https://acornui.com/docs/com.acornui.component/-container.html) is the [Parent](https://acornui.com/docs/com.acornui.core/-parent/index.html), and [UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the [Child](https://acornui.com/docs/com.acornui.core/-child-ro/index.html). 
 
+Within the application loop 
+
 ### Container
 
 ### Element Container
