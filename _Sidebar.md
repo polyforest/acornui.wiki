@@ -4,7 +4,7 @@
    * [[Getting Started]]
    * [[Acorn UI Architecture]]
      * [[Dependency Injection]]
-     * [[Component]]
+     * [[Components]]
      * [[Validation]]
      * [[Display Hierarchy]]
      * [[Styling]]
