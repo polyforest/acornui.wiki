@@ -61,3 +61,17 @@ An Owner provides three things:
 
 When a component's owner is disposed, that component will then dispose as well. This makes it easier to handle component cleanup. 
 
+### Creating a New Scope
+
+Scopes are hierarchical, so it's easy to create a scope that contains all the dependencies of its owner. 
+
+```kotlin
+class Main(owner: Owned) : StackLayoutContainer(owner) {
+    
+    init {
+        createScope(MyDependency to MyDependencyImpl) {
+            +yourComponent() // YourComponent will have access to MyDependency via inject(MyDependency)
+        }
+    }
+}
+```
