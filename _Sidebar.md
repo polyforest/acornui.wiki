@@ -1,5 +1,5 @@
 # Table of Contents
- * [[Overview]]
+ * [[Overview|Home]]
  * **Developer's Guide**
    * [[Getting Started]]
    * [[Acorn UI Architecture]]
