@@ -5,6 +5,7 @@
    * [[Building Views]]
    * [[Acorn UI Architecture]]
      * [[Dependency Injection]]
+     * [[Application]]
      * [[UI Components]]
      * [[Validation]]
      * [[Display Hierarchy]]
