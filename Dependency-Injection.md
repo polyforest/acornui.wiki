@@ -55,7 +55,7 @@ interface Foo {
 
 Acorn UI Components have a concept of an `Owner`.\
 An Owner provides three things: 
-1) A construction hierarchy (Not the same as the [[Display Hierarchy|UiComponent#Display_Hierarchy]]). This is used for things such as [[Styling]] rules.
+1) A construction hierarchy (Not the same as the [[Display Hierarchy|UI Components#Display_Hierarchy]]). This is used for things such as [[Styling]] rules.
 2) A notification of when the Owner has been disposed. 
 3) A reference to the Dependency Injector.
 
