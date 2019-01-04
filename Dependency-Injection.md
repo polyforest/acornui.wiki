@@ -38,7 +38,7 @@ fun injectorExample() {
 
 ### Lazy Dependencies
 
-A dependency key may provide a factory that will instantiate the dependency upon request. 
+A dependency key may provide a factory that will instantiate the dependency (once) upon request. 
 
 ```kotlin
 interface Foo {
