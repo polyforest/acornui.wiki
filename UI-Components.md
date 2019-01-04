@@ -2,7 +2,7 @@ Acorn UI has a robust suite of [[Components]] out of the box, but more important
 
 # UiComponent
 
-[UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the base class for all display components. Starting with a root [Stage](https://acornui.com/docs/com.acornui.component/-stage/index.html), there is a <a href="#display-hierarchy">display hierarchy</a> that is responsible for all [[user interaction|Interactivity Manager]] and rendering. 
+[UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the base class for all display components. Starting with a root [Stage](https://acornui.com/docs/com.acornui.component/-stage/index.html), there is a [display hierarchy](#display-hierarchy) that is responsible for all [[user interaction|Interactivity Manager]] and rendering. 
 
 A UiComponent has the following parts:
 * [Lifecycle](#lifecycle)
