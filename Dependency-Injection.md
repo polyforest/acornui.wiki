@@ -53,7 +53,7 @@ interface Foo {
 
 ### Owner
 
-Acorn UI Components have a reference to their [owner](https://acornui.com/docs/com.acornui.core.di/-owned/index.html). That is, the entity that created this component.\
+Acorn [[UI Components]] have a reference to their [owner](https://acornui.com/docs/com.acornui.core.di/-owned/index.html). That is, the entity that created this component.\
 This relationship is fixed, meaning that an object may never change its `owner` once set.
 
 An owner provides three things: 
