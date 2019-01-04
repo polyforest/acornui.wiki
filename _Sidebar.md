@@ -9,6 +9,7 @@
      * [[UI Components]]
      * [[Validation]]
      * [[Display Hierarchy]]
+     * [[Signals]]
      * [[Styling]]
    * [[Managers]]
      * [[Interactivity Manager]]
