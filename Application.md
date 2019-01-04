@@ -56,17 +56,5 @@ fun main(args: Array<String>) {
 }
 ```
 
-To add a dependency that isn't platform specific, there's an easier way -- creating a new scope. 
-Scopes are hierarchical, so it's easy to create a scope that contains all the dependencies of its owner. 
-
-```kotlin
-class Main(owner: Owned) : StackLayoutContainer(owner) {
-    
-    init {
-        createScope(MyDependency to MyDependencyImpl) {
-            +yourComponent() // YourComponent will have access to MyDependency via inject(MyDependency)
-        }
-    }
-}
-```
+To add a dependency that isn't platform specific, there's an easier way -- [creating a new scope](Dependency Injection#scopes). 
 
