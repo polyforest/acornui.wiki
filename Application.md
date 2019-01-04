@@ -1,6 +1,6 @@
 The Acorn UI [Application](https://acornui.com/docs/com.acornui.core/-application-base/index.html) is responsible for creating all application dependencies, then starting the application/game loop.
 
-The application can be configured via the [AppConfig](https://acornui.com/docs/com.acornui.core/-app-config/index.html)
+The application can be configured via the [AppConfig](https://acornui.com/docs/com.acornui.core/-app-config/index.html).
 
 An Acorn UI Application has the following lifecycle:
 
@@ -33,6 +33,26 @@ An incomplete list includes:
 * Asset Management
 * I18N
 * Bitmap Fonts
+
+To add or override a dependency, you can extend the Application and override or add a boot task.  
+
+Example:
+```kotlin
+fun main(args: Array<String>) {
+	object : LwjglApplication() {
+		override val interactivityTask by BootTask {
+			// Your own interactivity manager.
+			set(InteractivityManager, MyInteractivityManager(get(MouseInput), get(KeyInput), get(FocusManager)))
+		}
+
+		private val yourAddedTask by BootTask {
+			set(MyDependency, MyDependencyImpl(get(InteractivityManager)))
+		}
+	}.start(config) {
+		stage.addElement(Main(this))
+	}
+}
+```
 
 These dependencies are then provided via [[Dependency Injection]] to Acorn components. 
 
