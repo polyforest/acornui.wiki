@@ -61,7 +61,8 @@ Example:
 ```kotlin
 vGroup {
     // A button is added as an element to the new VerticalLayoutContainer (vGroup).
-    // It is up to that element container how or if the button is then added to the display hierarchy.  
+    // It is up to that element container how or if the button is then added to the
+    // display hierarchy.  
     +button()
 }
 ```
