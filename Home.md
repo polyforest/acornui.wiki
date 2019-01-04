@@ -12,9 +12,14 @@ Unlike traditional web development, you have pixel-perfect control over your con
 
 ### Examples
 
-- [Text](http://text.acornui.com) - [(Source)](https://github.com/polyforest/text-demo)
-- [Data Grid](http://datagrid.acornui.com) - [(Source)](https://github.com/polyforest/datagrid-demo)
-- [Spine](http://spine.acornui.com) - [(Source)](https://github.com/polyforest/spine-demo)
+![Text Demo](images/textDemoThumb.jpg "Text Demo")\
+[Text Demo](http://text.acornui.com) - [(Source)](https://github.com/polyforest/text-demo)
+
+![Data Grid Demo](images/datagridDemoThumb.jpg "Data Grid Demo")\
+[Data Grid Demo](http://datagrid.acornui.com) - [(Source)](https://github.com/polyforest/datagrid-demo)
+
+![Spine Demo](images/spineDemoThumb.jpg "Spine Demo")\
+[Spine Demo](http://spine.acornui.com) - [(Source)](https://github.com/polyforest/spine-demo)
 
 ### Other Resources
 Kotlin API Docs (Coming soon) - The AcornUI API documentation is published online as well as bundled as source jars to be used in your IDE.
