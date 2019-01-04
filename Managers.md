@@ -1,0 +1,1 @@
+Managers are [[dependencies|Dependency Injection]] that provide encapsulated functionality to your application. 
