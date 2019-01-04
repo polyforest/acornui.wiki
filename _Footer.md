@@ -1,1 +1,1 @@
-Copyright © 2019 [Poly Forest, LLC|polyforest.com]
+Copyright © 2019 [Poly Forest, LLC](polyforest.com)
