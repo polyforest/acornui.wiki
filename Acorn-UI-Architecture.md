@@ -38,7 +38,7 @@ This approach means that components do not require an "initialization phase", an
 
 Dependency injectors are simply maps, but with the possibility for hierarchy. That is, it is possible to create a "scope" where only part of your application receives (or overrides) a certain dependency.
 
-This map is in the form of   DKey<T> to T.  
+This map is in the form of   `DKey<T>` to `T`.  
 For example:
 
 ```kotlin
