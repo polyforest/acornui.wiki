@@ -10,6 +10,7 @@
      * [[Validation]]
      * [[Display Hierarchy]]
      * [[Signals]]
+     * [[Layout]]
      * [[Styling]]
    * [[Managers]]
      * [[Interactivity Manager]]

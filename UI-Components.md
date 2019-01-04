@@ -30,4 +30,39 @@ Within the [[application loop|Application]], `update()` is called on the Stage, 
 
 ### Container
 
+Containers may have UiComponent children. Sub-classes of [ContainerImpl](https://acornui.com/docs/com.acornui.component/-container-impl/index.html) are able to add children via the protected method `addChild()`. This is protected so that components must be explicit about their APIs and how externally provided components should be accepted.
+
+Example:
+
+```kotlin
+
+class MyContainer(owner: Owned) : ContainerImpl(owner) {
+
+    /**
+     * A new Button component is created, then added as a child of this container, 
+     * then assigned to the button property.
+     */
+    private val button = addChild(button())
+
+}
+```
+
+In this example, the button is not exposed as part of MyContainer's API except as a read-only child. It is merely part of the display hierarchy and used internally by MyContainer.
+It is also important to note that `ContainerImpl` is a low-level component and does not by default handle layout, which means in this example MyContainer has a default size of 0f and therefore will not be interactive. See [[Layout]] for custom layout examples. 
+
 ### Element Container
+
+An [ElementContainerImpl](https://acornui.com/docs/com.acornui.component/-element-container-impl/index.html) is a [ContainerImpl](https://acornui.com/docs/com.acornui.component/-container-impl/index.html) but also accepts external components to be added. External elements by default are added to the display hierarchy via `addChild()`, but this behavior is implementation specific and may be overriden. 
+
+Elements are added via the public function `addElement()`, or via the convenience `unaryPlus` method `+`. 
+
+Example:
+
+```kotlin
+vGroup {
+    // A button is added as an element to the new VerticalLayoutContainer (vGroup).
+    // It is up to that element container how or if the button is then added to the display hierarchy.  
+    +button()
+}
+```
+
