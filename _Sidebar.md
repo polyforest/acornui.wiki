@@ -9,7 +9,7 @@
      * [[Validation]]
      * [[Display Hierarchy]]
      * [[Styling]]
-   * Managers
+   * [[Managers]]
      * [[Interactivity Manager]]
      * [[Focus Manager]]
      * [[Pop-up Manager]]
