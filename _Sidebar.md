@@ -12,7 +12,7 @@
      * [[Interactivity Manager]]
      * [[Focus Manager]]
      * [[Pop-up Manager]]
-   * [[Components]]
+   * Components
      * [[Button]]
      * [[Calendar]]
      * [[ColorPicker]]
