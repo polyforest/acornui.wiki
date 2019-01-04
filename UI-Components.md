@@ -4,7 +4,7 @@ Acorn UI has a robust suite of [[Components]] out of the box, but more important
 
 [UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the base class for all display components. Starting with a root [Stage](https://acornui.com/docs/com.acornui.component/-stage/index.html), there is a [display hierarchy](#display-hierarchy) that is responsible for all [[user interaction|Interactivity Manager]] and rendering. 
 
-A UiComponent has the following pieces:
+A UiComponent has the following major pieces:
 * [Lifecycle](#lifecycle)
 * [[Validation]]
 * [[Interactivity|Interactivity Manager]]
@@ -20,7 +20,11 @@ When a component is disposed, all of its display children will be removed, but o
 ## Display Hierarchy
 
 With the [Stage](https://acornui.com/docs/com.acornui.component/-stage/index.html) dependency as the root, there is a tree of UiComponents that make up the display hierarchy. 
-This display hierarchy is responsible for the order of [[validation|Validation]], [[tab focus|Focus Manager]], [[interaction|Interactivity Manager]], [rendering](#rendering), and more.
+This display hierarchy is responsible for the order of [[validation|Validation]], [[tab focus|Focus Manager]], [[interaction|Interactivity Manager]], [[rendering|Rendering]], and more.
+
+Tree relationships in Acorn UI are typically represented using a [Parent](https://acornui.com/docs/com.acornui.core/-parent/index.html) and [Child](https://acornui.com/docs/com.acornui.core/-child-ro/index.html) relationship. Through extension functions we can easily traverse hierarchies in a level-order (breadth-first) or pre-order (depth-first) fashion. 
+
+In the Display Hierarchy, [Container](https://acornui.com/docs/com.acornui.component/-container.html) is the [Parent](https://acornui.com/docs/com.acornui.core/-parent/index.html), and [UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the [Child](https://acornui.com/docs/com.acornui.core/-child-ro/index.html). 
 
 ### Container
 
