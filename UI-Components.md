@@ -2,7 +2,7 @@
 
 A UiComponent has the following major pieces:
 * [Lifecycle](#lifecycle)
-* [[Validation]]
+* [Validation](#validation)
 * [[Interactivity|Interactivity Manager]]
 * [[Styling]]
 
@@ -12,6 +12,10 @@ The UiComponent [Lifecycle](https://acornui.com/docs/com.acornui.core/-lifecycle
 
 When a component is added to the Stage, that component and all of its display descendants will become activated. 
 When a component is disposed, all of its display children will be removed, but only the components it was responsible for constructing will be disposed. #see [Owner](Dependency-Injection#owner)
+
+## Validation
+
+Validation is described more thoroughly in the [[Validation]] section, but in the context of [UiComponentImpl](https://acornui.com/docs/com.acornui.component/-ui-component-impl/index.html), there is a tree of validation nodes, and when those nodes become invalidated, their corresponding `updateXXX()` method will be invoked on the next validation.
 
 ## Display Hierarchy
 
@@ -23,8 +27,6 @@ Tree relationships in Acorn UI are typically represented using a [Parent](https:
 In the Display Hierarchy, [Container](https://acornui.com/docs/com.acornui.component/-container.html) is the [Parent](https://acornui.com/docs/com.acornui.core/-parent/index.html), and [UiComponent](https://acornui.com/docs/com.acornui.component/-ui-component/index.html) is the [Child](https://acornui.com/docs/com.acornui.core/-child-ro/index.html). 
 
 Within the [[application loop|Application]], `update()` is called on the Stage, which in turn calls `update()` on its display children. `update()` typically has one purpose: to [[validate|Validation]] the component.
-
-
 
 ### Container
 
