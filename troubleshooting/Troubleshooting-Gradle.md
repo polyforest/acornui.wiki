@@ -1,4 +1,3 @@
-# Troubleshooting Gradle
 ## Gradle JVM Option is incorrect
 When importing a gradle project, if you get this error, it means the project's JDK was not setup before importing the project.
 
