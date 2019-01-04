@@ -53,11 +53,13 @@ interface Foo {
 
 ### Owner
 
-Acorn UI Components have a concept of an `Owner`.\
-An Owner provides three things: 
-1) A construction hierarchy (Not the same as the [[Display Hierarchy|UI Components#display-hierarchy]]). This is used for things such as [[Styling]] rules.
-2) A notification of when the Owner has been disposed. 
-3) A reference to the Dependency Injector.
+Acorn UI Components have a reference to their [owner](https://acornui.com/docs/com.acornui.core.di/-owned/index.html). That is, the entity that created this component.\
+This relationship is fixed, meaning that an object may never change its `owner` once set.
+
+An owner provides three things: 
+1) A construction hierarchy (Not the same as the [[Display Hierarchy|UI Components#display-hierarchy]]). This relationship is used for things such as [[Styling]] rules.
+2) A notification of when the owner has been disposed. 
+3) A reference to the Dependency Injector that should be used.
 
 When a component's owner is disposed, that component will then dispose as well. This makes it easier to handle component cleanup. 
 
