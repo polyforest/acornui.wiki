@@ -2,7 +2,7 @@
 
 Acorn UI is a framework for developing rich, cross-platform applications and games.
  
-Acorn UI allows you to develop write once, run anywhere content with excellent hardware accelerated performance.
+Acorn UI allows you to develop write once, run anywhere content with excellent hardware-accelerated performance.
 
 Using the language [Kotlin](https://kotlinlang.org/), a concise, scalable, and versatile language, your code can be compiled to run on various platforms such as the browser, mobile devices, and desktop. Acorn UI provides the abstraction layer to these platforms, to handle input, graphics rendering, file IO, and more. 
 
