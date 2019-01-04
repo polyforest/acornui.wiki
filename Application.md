@@ -34,7 +34,9 @@ An incomplete list includes:
 * I18N
 * Bitmap Fonts
 
-To add or override a dependency, you can extend the Application and override or add a boot task.  
+These dependencies are then provided via [[Dependency Injection]] to Acorn components. 
+
+To add or override a platform-specific dependency, you can extend the Application and override or add a boot task.  
 
 Example:
 ```kotlin
@@ -54,7 +56,17 @@ fun main(args: Array<String>) {
 }
 ```
 
-These dependencies are then provided via [[Dependency Injection]] to Acorn components. 
+To add a dependency that isn't platform specific, there's an easier way -- creating a new scope. 
+Scopes are hierarchical, so it's easy to create a scope that contains all the dependencies of its owner. 
 
-
+```kotlin
+class Main(owner: Owned) : StackLayoutContainer(owner) {
+    
+    init {
+        createScope(MyDependency to MyDependencyImpl) {
+            +yourComponent() // YourComponent will have access to MyDependency via inject(MyDependency)
+        }
+    }
+}
+```
 
