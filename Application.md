@@ -1,5 +1,7 @@
 The Acorn UI [Application](https://acornui.com/docs/com.acornui.core/-application-base/index.html) is responsible for creating all application dependencies, then starting the application/game loop.
 
+The application can be configured via the [AppConfig](https://acornui.com/docs/com.acornui.core/-app-config/index.html)
+
 An Acorn UI Application has the following lifecycle:
 
 * Application Bootstrap
