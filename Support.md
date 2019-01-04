@@ -4,5 +4,5 @@ To become a contributor or sponsor, please reach out to us at [PolyForest.com](h
 
 # Sponsors
 
-![Matrix Precise](images/sponsors/matrixprecise.png "Matrix Precise")
+<a href="http://www.matrixprecise.com">![Matrix Precise](images/sponsors/matrixprecise.png "Matrix Precise")</a>
 
