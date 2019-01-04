@@ -56,5 +56,5 @@ fun main(args: Array<String>) {
 }
 ```
 
-To add a dependency that isn't platform specific, there's an easier way [[creating a new scope|Dependency Injection#scopes]]. 
+To add a dependency that isn't platform specific, there's an easier way: [[creating a new scope|Dependency Injection#scopes]]. 
 
