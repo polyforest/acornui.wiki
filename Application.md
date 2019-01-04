@@ -1,0 +1,1 @@
+The [Application](https://acornui.com/docs/com.acornui.core/-application-base/index.html) is responsible for creating all application dependencies, then starting the loop.
