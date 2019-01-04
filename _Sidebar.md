@@ -19,6 +19,7 @@
      * [[Calendar]]
      * [[ColorPicker]]
        ....
+   * [[Fonts]]
    * [[Style Guide]]
  * **Troubleshooting**
    * [[Troubleshooting Gradle]]
