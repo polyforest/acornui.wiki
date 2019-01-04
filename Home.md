@@ -12,13 +12,13 @@ Unlike traditional web development, you have pixel-perfect control over your con
 
 ### Examples
 
-![Text Demo](images/textDemoThumb.jpg "Text Demo")\
+<a href="http://text.acornui.com">![Text Demo](images/textDemoThumb.jpg "Text Demo")</a>\
 [Text Demo](http://text.acornui.com) - [(Source)](https://github.com/polyforest/text-demo)
 
-![Data Grid Demo](images/datagridDemoThumb.jpg "Data Grid Demo")\
+<a href="http://datagrid.acornui.com">![Data Grid Demo](images/datagridDemoThumb.jpg "Data Grid Demo")</a>\
 [Data Grid Demo](http://datagrid.acornui.com) - [(Source)](https://github.com/polyforest/datagrid-demo)
 
-![Spine Demo](images/spineDemoThumb.jpg "Spine Demo")\
+<a href="http://spine.acornui.com">![Spine Demo](images/spineDemoThumb.jpg "Spine Demo")</a>\
 [Spine Demo](http://spine.acornui.com) - [(Source)](https://github.com/polyforest/spine-demo)
 
 ### Other Resources
