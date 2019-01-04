@@ -7,6 +7,7 @@
      * [[UiComponent]]
      * [[Validation]]
      * [[Display Hierarchy]]
+     * [[Styling]]
    * [[Style Guide]]
  * **Troubleshooting**
    * [[Troubleshooting Gradle]]
