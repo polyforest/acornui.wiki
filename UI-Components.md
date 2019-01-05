@@ -15,7 +15,7 @@ When a component is disposed, all of its display children will be removed, but o
 
 ## Validation
 
-Validation is described more thoroughly in the [[Validation]] section, but in the context of [UiComponentImpl](https://acornui.com/docs/com.acornui.component/-ui-component-impl/index.html), there is a tree of validation nodes, and when those nodes become invalidated, their corresponding `updateXXX()` method will be invoked on the next validation.
+Validation is described more thoroughly in the [[Validation]] section, but in the context of [UiComponentImpl](https://acornui.com/docs/com.acornui.component/-ui-component-impl/index.html), there is a tree of validation nodes, and when those nodes become invalidated, their corresponding protected `updateXXX()` methods will be invoked on the next validation.
 
 ## Display Hierarchy
 
@@ -48,21 +48,21 @@ class MyContainer(owner: Owned) : ContainerImpl(owner) {
 ```
 
 In this example, the button is not exposed as part of MyContainer's API except as a read-only child. It is merely part of the display hierarchy and used internally by MyContainer.
-It is also important to note that `ContainerImpl` is a low-level component and does not by default handle layout, which means in this example MyContainer has a default size of 0f and therefore will not be interactive. See [[Layout]] for custom layout examples. 
+It is also important to note that `ContainerImpl` is a low-level component and does not by default handle layout, which means in this example MyContainer has a default size of \[0f, 0f] and therefore will not be interactive. See [[Layout]] for custom layout examples. 
 
 ### Element Container
 
 An [ElementContainerImpl](https://acornui.com/docs/com.acornui.component/-element-container-impl/index.html) is a [ContainerImpl](https://acornui.com/docs/com.acornui.component/-container-impl/index.html) but also accepts external components to be added. External elements by default are added to the display hierarchy via `addChild()`, but this behavior is implementation specific and may be overriden. 
 
-Elements are added via the public function `addElement()`, or via the convenience `unaryPlus` method `+`. 
+Elements are added via the public `addElement()` method, or via the convenience `unaryPlus` method `+`. 
 
 Example:
 
 ```kotlin
 vGroup {
     // A button is added as an element to the new VerticalLayoutContainer (vGroup).
-    // It is up to that element container how or if the button is then added to the
-    // display hierarchy.  
+    // It is up to that element container how or if the button is then added to 
+    // the display hierarchy.
     +button()
 
     // The same thing:
