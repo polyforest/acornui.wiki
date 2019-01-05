@@ -32,7 +32,7 @@ validation = validationGraph {
 
 This graph visually will look like:
 
-![Validation List](images/validationList.png "Validation List")
+![Validation List](images/ValidationList.png "Validation List")
 
 Where the arrows point to a node's dependencies. \
 You can see that for UI Components that if Styles is invalidated, Size Constraints will also be invalidated, and therefore Layout as well. Because of this, it is safe to refer to calculated style properties within `updateLayout()` or `updateSizeConstraints()`.
