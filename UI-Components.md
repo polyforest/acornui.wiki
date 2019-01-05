@@ -53,7 +53,7 @@ It is also important to note that `ContainerImpl` is a low-level component and d
 
 ### Element Container
 
-An [ElementContainerImpl](https://acornui.com/docs/com.acornui.component/-element-container-impl/index.html) is a [ContainerImpl](https://acornui.com/docs/com.acornui.component/-container-impl/index.html) but also accepts external components to be added. External elements by default are added to the display hierarchy via `addChild()`, but this behavior is implementation specific and may be overriden. 
+An [ElementContainerImpl](https://acornui.com/docs/com.acornui.component/-element-container-impl/index.html) is a [ContainerImpl](https://acornui.com/docs/com.acornui.component/-container-impl/index.html) but also publically accepts external components to be added. External elements by default are added to the display hierarchy via `addChild()`, but this behavior is implementation specific and may be overriden. 
 
 Elements are added via the public `addElement()` method, or via the convenience `unaryPlus` method `+`. 
 
