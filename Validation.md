@@ -11,7 +11,7 @@ At the time of this article, UiComponent has a default validation graph of the f
 
 ```kotlin
 val r = this
-validation = validationTree {
+validation = validationGraph {
 	ValidationFlags.apply {
 		addNode(STYLES, r::updateStyles)
 		addNode(HIERARCHY_ASCENDING, r::updateHierarchyAscending)
@@ -29,4 +29,8 @@ validation = validationTree {
 	}
 }
 ```
+
+
+
+> Acorn UI reserves the first 16 validation flags for internal use (as enumerated by [`ValidationFlags`](https://acornui.com/docs/com.acornui.component/-validation-flags/index.html)). Custom components should use only the last 16 flags, starting at `1 shl 16`.
 
