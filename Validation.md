@@ -30,6 +30,90 @@ validation = validationGraph {
 }
 ```
 
+This graph visually will look like:
+
+![Validation List](images/validationList.png "Validation List")
+
+Where the arrows point to a node's dependencies. \
+You can see that for UI Components that if Styles is invalidated, Size Constraints will also be invalidated, and therefore Layout as well. Because of this, it is safe to refer to calculated style properties within `updateLayout()` or `updateSizeConstraints()`.
+
+It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that creates a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
+```kotlin
+class Sample(owner: Owned) : UiComponentImpl(owner) {
+    init {
+        validation.addNode(VERTICES, dependencies = ValidationFlags.LAYOUT or ValidationFlags.STYLES or ValidationFlags.CONCATENATED_TRANSFORM or ValidationFlags.CONCATENATED_COLOR_TRANSFORM, dependents = 0, onValidate = this::updateVertices)
+    }
+    
+    private fun updateVertices() {
+       // Safe to refer to properties calculated in nodes defined as dependencies such as style properties, concatenatedTransform, concatenatedColorTint, or bounds
+    }
+    
+    companion object {
+        private const val VERTICES = 1 shl 16 // Custom flags should start at 2^16 
+    }
+}
+```
+
+Using validation nodes we can also 'inject' nodes that add dependants.\
+For example, let's say we have a custom layout that uses special properties that are calculated from both style properties, and externally set properties.  To do this we would create a new validation node with LAYOUT as a dependent and STYLES as a dependency. 
+
+Example:
+
+```kotlin
+
+/**
+ * A container with two buttons, placed horizontally with a gap that is calculated by multiplying
+ * the style.gap with gapMultiplier.
+ */ 
+class Sample(owner: Owned) : ContainerImpl(owner) {
+      
+    val style = bind(SampleStyle())
+    
+    // Changing this property will invalidate PROPERTIES and therefore LAYOUT
+    var gapMultiplier by validationProp(1f, PROPERTIES)
+    
+    private val b1 = addChild(button())
+    private val b2 = addChild(button())
+    
+    // Calculated in updateProperties()
+    private var calculatedGap = 1f    
+    
+    init {
+        // When STYLE invalidates, PROPERTIES will also invalidate.
+        // When LAYOUT validates, PROPERTIES will validate first.
+        validation.addNode(PROPERTIES, dependencies = ValidationFlags.STYLES, dependents = ValidationFlags.LAYOUT, onValidate = this::updateProperties)
+    }
+       
+    private fun updateProperties() {
+       // Pretend this is expensive to calculate:
+       calculatedGap = gapMultiplier * style.gap
+    }
+    
+    override fun updateLayout(explicitWidth: Float?, explicitHeight: Float?, out: Bounds) {
+       // Safe to use calculatedGap because LAYOUT depends on PROPERTIES. Positions b2 horizontally after b1 plus calculatedGap.
+       b2.moveTo(x = b1.width + calculatedGap, y = 0f)
+       // Sets the size of this component to include the area of both b1 and b2.
+       out.set(b2.right, maxOf(b1.height, b2.height))
+    }
+    
+    companion object {
+        private const val PROPERTIES = 1 shl 16 // Custom flags should start at 2^16 
+    }
+}
+
+class SampleStyle : StyleBase() {
+	override val type: StyleType<SampleStyle> = Companion
+
+	/**
+	 * The gap between button 1 and button 2
+	 */
+	var gap by prop(2f)
+
+	companion object : StyleType<SampleStyle>
+}
+
+
+```
 
 
 > Acorn UI reserves the first 16 validation flags for internal use (as enumerated by [`ValidationFlags`](https://acornui.com/docs/com.acornui.component/-validation-flags/index.html)). Custom components should use only the last 16 flags, starting at `1 shl 16`.
