@@ -1,4 +1,4 @@
-A [ValidationGraph](https://acornui.com/docs/com.acornui.component/-validation-tree/index.html) is a conceptual graph that allows for a set of validation nodes that can have multiple dependencies and multiple dependents. 
+A [ValidationGraph](https://acornui.com/docs/com.acornui.component/-validation-graph/index.html) is a conceptual graph that allows for a set of validation nodes that can have multiple dependencies and multiple dependents. 
 
 For performance reasons, the graph internally uses bit flags for tracking state. This means that the ValidationGraph has a limitation of 32 nodes total. 
 
