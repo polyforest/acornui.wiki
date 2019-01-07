@@ -12,7 +12,7 @@ An Acorn UI Application has the following lifecycle:
     * Render
 * Application Disposal
 
-The Update Tick step invokes `update()` on the Stage. The Render step invokes `render()` on the Stage. `render()` will be called at most [AppConfig#frameRate](https://acornui.com/docs/com.acornui.core/-app-config/index.html) times per second, but may be less depending on performance. `update()`, however, will always try to match the frame rate. This may mean that it will be called multiple times per tick. This is important in order to keep animation speeds independent of frame rate. 
+The Update Tick step invokes `update()` on the Stage. The Render step invokes `render()` on the Stage. `update()` and `render()` will be called at most [AppConfig#frameRate](https://acornui.com/docs/com.acornui.core/-app-config/index.html) times per second, but may be less depending on performance. The time driver, however, will always try to catch up to the frame rate. This may mean that it will be called multiple times per tick. This is important in order to keep animations smooth and independent of validation and render frame rate. 
 
 ## Bootstrap
 The bootstrap is responsible for creating the Application's system dependencies. 
