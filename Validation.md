@@ -48,6 +48,20 @@ It's by the `validationProp` delegate.\
 Example:\
 `var cameraOverride: CameraRo? by validationProp(null, ValidationFlags.CAMERA)`
 
+If you have a property that is calculated in a validation method. Be sure to trigger a validate if that property is exposed externally.
+
+Example:\
+```kotlin
+/**
+ * The actual read-only bounds of this component.
+ */
+override val bounds: BoundsRo
+	get() {
+		validate(ValidationFlags.LAYOUT)
+		return _bounds
+	}
+```
+
 ## Adding Custom Validation
 
 It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that creates a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
@@ -136,4 +150,4 @@ The new validation graph looks like this:\
 
 ## Display Graph
 
-Validation on the Display Graph is a single-pass system. In the Application/Game loop, `update()` is called on every [[active|Lifecycle]] component on the Stage in a breadth-first manner. 
+Validation on the Display Graph is a single-pass system. In the Application/Game loop, `update()` is called on every [[active|UI-Components#lifecycle]] component on the Stage in a breadth-first manner. 
