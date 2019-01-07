@@ -64,7 +64,7 @@ override val bounds: BoundsRo
 
 ## Adding Custom Validation
 
-It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that creates a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
+It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that uses a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
 ```kotlin
 class Sample(owner: Owned) : UiComponentImpl(owner) {
     init {
@@ -150,4 +150,14 @@ The new validation graph looks like this:\
 
 ## Display Graph
 
-Validation on the Display Graph is a single-pass system. In the Application/Game loop, `update()` is called on every [[active|UI-Components#lifecycle]] component on the Stage in a breadth-first manner. 
+Validation on the Display Graph is a single-pass system. In the Application/Game loop, `update()` is called on every [[active|UI-Components#lifecycle]] component on the Stage in a breadth-first manner. This will validate all invalid flags every frame.
+
+A validation step, such as LAYOUT, may require LAYOUT on children to be valid, which effectively makes that specific step of the validation pass depth-first, not breadth-first. 
+
+```kotlin
+override fun updateLayout(explicitWidth: Float?, explicitHeight: Float?, out: Bounds) {
+   childA.setSize(explicitWidth, explicitHeight) // Invalidates LAYOUT on childA
+   out.set(childA.bounds) // Requesting bounds will validate LAYOUT on childA (thus making the returned value up-to-date).
+}
+```
+
