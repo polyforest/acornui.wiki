@@ -43,6 +43,11 @@ To invalidate flag(s), call `invalidate(flags: Int)` with the flags you wish to 
 
 ## Validation Properties
 
+There is a convenient way to create a property that, when changed, will invalidate a given flag mask. 
+It's by the `validationProp` delegate.\
+Example:\
+`var cameraOverride: CameraRo? by validationProp(null, ValidationFlags.CAMERA)`
+
 ## Adding Custom Validation
 
 It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that creates a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
