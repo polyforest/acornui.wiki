@@ -50,7 +50,7 @@ Example:\
 
 If you have a property that is calculated in a validation method. Be sure to trigger a validate if that property is exposed externally.
 
-Example:\
+Example:
 ```kotlin
 /**
  * The actual read-only bounds of this component.
