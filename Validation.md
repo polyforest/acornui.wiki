@@ -39,7 +39,7 @@ You can see that for UI Components that if Styles is invalidated, Size Constrain
 
 ## Validate / Invalidate
 
-To invalidate flag(s), call `invalidate(flags: Int)` with the flags you wish to invalidate. To invalidate multiple flags at once, use the `or` operator. `invalidate(ValidationFlags.LAYOUT or ValidationFlags.COLOR_TRANSFORM)`.
+To invalidate flag(s), call `invalidate(flags: Int)` with the flags you wish to invalidate. To invalidate multiple flags at once, use the `or` operator. `invalidate(ValidationFlags.LAYOUT or ValidationFlags.COLOR_TRANSFORM)`. Note that invalidating a flag will automatically invalidate flag dependents.
 
 ## Validation Properties
 
