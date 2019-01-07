@@ -54,6 +54,9 @@ class Sample(owner: Owned) : UiComponentImpl(owner) {
 }
 ```
 
+The new validation graph looks like this:\
+![Validation List With Vertices](images/ValidationListWVertices.png "Validation List With Vertices")
+
 Using validation nodes we can also 'inject' nodes that add dependants.\
 For example, let's say we have a custom layout that uses special properties that are calculated from both style properties, and externally set properties.  To do this we would create a new validation node with LAYOUT as a dependent and STYLES as a dependency. 
 
@@ -111,9 +114,10 @@ class SampleStyle : StyleBase() {
 
 	companion object : StyleType<SampleStyle>
 }
-
-
 ```
+
+The new validation graph looks like this:\
+![Validation List With Properties](images/ValidationListWProperties.png "Validation List With Properties")
 
 
 > Acorn UI reserves the first 16 validation flags for internal use (as enumerated by [`ValidationFlags`](https://acornui.com/docs/com.acornui.component/-validation-flags/index.html)). Custom components should use only the last 16 flags, starting at `1 shl 16`.
