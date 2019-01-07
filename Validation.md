@@ -37,6 +37,14 @@ This graph visually will look like:
 Where the arrows point to a node's dependencies. \
 You can see that for UI Components that if Styles is invalidated, Size Constraints will also be invalidated, and therefore Layout as well. Because of this, it is safe to refer to calculated style properties within `updateLayout()` or `updateSizeConstraints()`.
 
+## Validate / Invalidate
+
+To invalidate flag(s), call `invalidate(flags: Int)` with the flags you wish to invalidate. To invalidate multiple flags at once, use the `or` operator. `invalidate(ValidationFlags.LAYOUT or ValidationFlags.COLOR_TRANSFORM)`.
+
+## Validation Properties
+
+## Adding Custom Validation
+
 It is possible to add validation nodes that depend on multiple flags. A good example of this is if you have custom rendering that creates a list of vertices, and those vertices depend on calculations made in `updateLayout()`, as well as the component's global transformation or global color tint.
 ```kotlin
 class Sample(owner: Owned) : UiComponentImpl(owner) {
@@ -119,6 +127,4 @@ class SampleStyle : StyleBase() {
 The new validation graph looks like this:\
 ![Validation List With Properties](images/ValidationListWProperties.png "Validation List With Properties")
 
-
 > Acorn UI reserves the first 16 validation flags for internal use (as enumerated by [`ValidationFlags`](https://acornui.com/docs/com.acornui.component/-validation-flags/index.html)). Custom components should use only the last 16 flags, starting at `1 shl 16`.
-
