@@ -133,3 +133,7 @@ The new validation graph looks like this:\
 ![Validation List With Properties](images/ValidationListWProperties.png "Validation List With Properties")
 
 > Acorn UI reserves the first 16 validation flags for internal use (as enumerated by [`ValidationFlags`](https://acornui.com/docs/com.acornui.component/-validation-flags/index.html)). Custom components should use only the last 16 flags, starting at `1 shl 16`.
+
+## Display Graph
+
+Validation on the Display Graph is a single-pass system. In the Application/Game loop, `update()` is called on every [[active|Lifecycle]] component on the Stage in a breadth-first manner. 
