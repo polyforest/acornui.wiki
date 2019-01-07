@@ -12,8 +12,9 @@ An Acorn UI Application has the following lifecycle:
     * Render
 * Application Disposal
 
-The Update Tick step invokes `update()` on the Stage. The Render step invokes `render()` on the Stage. `update()` and `render()` will be called at most [AppConfig#frameRate](https://acornui.com/docs/com.acornui.core/-app-config/index.html) times per second, but may be less depending on performance. Update and render are _only_ called if a window render has been requested, or if [`Window.continuousRendering`](https://acornui.com/docs/com.acornui.core.graphic/-window/index.html) is true.
-The time driver, however, will always try to catch up to the frame rate. This means that it may be called multiple times per tick. This is important in order to keep animations smooth and independent of validation and render frame rate. 
+The Update Tick step invokes `update()` on the Stage. The Render step invokes `render()` on the Stage. `update()` and `render()` will be called every [`stepTime`](https://acornui.com/docs/com.acornui.core/-app-config/index.html) ms, but may be less depending on performance. Update and render are _only_ called if a window render has been requested, or if [`Window.continuousRendering`](https://acornui.com/docs/com.acornui.core.graphic/-window/index.html) is true.
+
+The time driver, however, will always try to catch up to the frame rate if performance is causing less than perfect frame times. This means that it may be called multiple times per tick. This is important in order to keep animations smooth and independent of validation and render frame rate. For example if each frame takes 10% longer to execute, the time driver will accumulate time until it requires an extra update call.
 
 > The time driver is always invoked with the [`AppConfig.stepTime`](https://acornui.com/docs/com.acornui.core/-app-config/index.html). 
 
