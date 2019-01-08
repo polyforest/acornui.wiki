@@ -15,6 +15,7 @@
      * [[Commands]]
      * [[Layout]]
      * [[Styling]]
+     * [[Animation]]     
    * [[Managers]]
      * [[Interactivity Manager]]
      * [[Focus Manager]]
