@@ -1,9 +1,9 @@
 # Setting Up a New Project
 
-## Install Intellij IDEA
+## Install IntelliJ IDEA
 _(Optional / Recommended)_
-- [Download Ultimate](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac)
-- [Download Community](https://www.jetbrains.com/idea/download/download-thanks.html?platform=mac&code=IIC)
+- [Download IntelliJ IDEA](https://www.jetbrains.com/idea/download)
+Both Ultimate and Community editions work with Acorn UI, however, Ultimate has better JS Debugging support.
 
 ## Create Acorn UI Project
 - [Clone AcornUi](https://github.com/polyforest/acornui.git).
