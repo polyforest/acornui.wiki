@@ -22,4 +22,4 @@ Unlike traditional web development, you have pixel-perfect control over your con
 [Spine Demo](http://spine.acornui.com) - [(Source)](https://github.com/polyforest/spine-demo)
 
 ### Other Resources
-Kotlin API Docs (Coming soon) - The AcornUI API documentation is published online as well as bundled as source jars to be used in your IDE.
+[Kotlin API Docs](https://www.acornui.com/docs)
