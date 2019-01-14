@@ -1,7 +1,7 @@
-# Dev Environment Setup
+# Development Environment Setup
 1. [Download and install](https://www.jetbrains.com/idea/download) Intellij IDEA _(optional/recommended)_  
     _Both Ultimate and Community editions work with Acorn UI, however, Ultimate has better JS Debugging support._
-2. [Clone AcornUi](https://github.com/polyforest/acornui.git)
+2. [Clone Acorn UI](https://github.com/polyforest/acornui.git)
 3. [Download and install](https://www.azul.com/downloads/zulu/) OpenJDK for your platform (1.8)
 4. [Configure](#configure-project-structure) Project Structure in Intellij IDEA
 5. Setup an `ACORNUI_HOME` Path Variable to the `acornui` project root.  
@@ -9,11 +9,11 @@
 6. Get dependencies  
    _(Run > Run… > getDependencies.kts)_
 
-## Create AcornUI Project
+## Create Acorn UI Project
 TBD
 
-## Work With An Existing AcornUi Project
-Given a functioning [AcornUi dev environment](#dev-environment-setup), simply [configure](#configure-project-structure) Project Structure in Intellij IDEA.
+## Work With An Existing Acorn UI Project
+Given a functioning [Acorn UI dev environment](#development-environment-setup), simply [configure](#configure-project-structure) Project Structure in Intellij IDEA.
 
 ### Configure Project Structure
 1. Open the root project folder in Intellij IDEA.
