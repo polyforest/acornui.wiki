@@ -27,8 +27,6 @@
        ....
    * [[Fonts]]
    * [[Style Guide]]
- * **Troubleshooting**
-   * [[Troubleshooting Gradle]]
  * [[Roadmap]]
  * [[Support]]
 
