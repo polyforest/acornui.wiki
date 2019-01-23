@@ -84,7 +84,7 @@ class Sample(owner: Owned) : UiComponentImpl(owner) {
 The new validation graph looks like this:\
 ![Validation List With Vertices](images/ValidationListWVertices.png "Validation List With Vertices")
 
-Using validation nodes we can also 'inject' nodes that add dependants.\
+Using validation nodes we can also 'inject' nodes that add dependents.\
 For example, let's say we have a custom layout that uses special properties that are calculated from both style properties, and externally set properties.  To do this we would create a new validation node with LAYOUT as a dependent and STYLES as a dependency. 
 
 Example:
