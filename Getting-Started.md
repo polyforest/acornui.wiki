@@ -54,14 +54,14 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
 ### Homebrew
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
-## Install
+#### Install
 
 _From a terminal..._  
     `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-## Quick Reference
+#### Quick Reference
 
 _From a terminal..._  
     `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
