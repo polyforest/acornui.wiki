@@ -80,6 +80,9 @@ _From a terminal..._
 
 It aids in downloading, installing/uninstalling official Oracle or OpenJDK distros side-by-side, and switching out `JAVA_HOME` and its interaction with `PATH`.
 
-_Install it with [Homebrew](#homebrew) via..._
+#### Install
+
+_From a terminal with [Homebrew](#homebrew)..._  
+    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
 
       brew install jabba
