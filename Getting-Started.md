@@ -51,6 +51,8 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
     - [jabba](#jabba) > Refer to jabba documentation on where jdks are stored by jabba for your platform
 5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
 
+---
+
 ### Homebrew
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
