@@ -1,13 +1,24 @@
 # Development Environment Setup
 1. [Download and install](https://www.jetbrains.com/idea/download) Intellij IDEA _(optional/recommended)_  
     _Both Ultimate and Community editions work with Acorn UI, however, Ultimate has better JS Debugging support._
-2. [Clone Acorn UI](https://github.com/polyforest/acornui.git)
-3. [Download and install](https://www.azul.com/downloads/zulu/) OpenJDK for your platform (1.8)
+2. [Clone Acorn UI](https://github.com/polyforest/acornui.git) \
+    `git clone https://github.com/polyforest/acornui.git`
+3. Download and install a JDK for your platform (1.9+)\**
+    - [Oracle's JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+    - [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)
+    - [Use jabba](https://github.com/shyiko/jabba)\*
 4. [Configure](#configure-project-structure) Project Structure in Intellij IDEA
 5. Setup an `ACORNUI_HOME` Path Variable to the `acornui` project root.  
-   _(Settings/Preferences > Appearance & Behavior > Path Variables)_
+    _(Settings/Preferences > Appearance & Behavior > Path Variables)_
 6. Get dependencies  
-   _(Run > Run… > getDependencies.kts)_
+    _(Run > Run… > getDependencies.kts)_
+
+\* MAC users are encouraged to ease installation by using [Homebrew](https://brew.sh/) to install [jabba](https://github.com/shyiko/jabba):  `brew install jabba`
+
+*[Homebrew](https://brew.sh/)* is a package manager for MACOS.  
+*[jabba](https://github.com/shyiko/jabba)* is a cross-platform JDK/JRE manager (install/uninstall Oracle or OpenJDK distros side-by-side, switches PATH, etc with ease)
+
+\** Acorn UI officially supports 1.9-1.11.x
 
 ## Create Acorn UI Project
 TBD
@@ -21,7 +32,7 @@ Given a functioning [Acorn UI dev environment](#development-environment-setup), 
 3. In Intellij IDEA, Open the project's root directory and ensure the following:
     - Via `File > Project Structure > SDKs | Kotlin SDK` is listed.  
     ...see [Install Kotlin SDK in IDE](#install-kotlin-sdkin-ide)
-    - Via `File > Project Structure > Project | Project SDK` is `1.8`.  
+    - Via `File > Project Structure > Project | Project SDK` is `1.9`.  
 
 ### Install Kotlin SDK in IDE
 Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
@@ -29,13 +40,13 @@ Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's r
 2. Click the `+` icon.
 3. Select `Kotlin SDK`.
 
-### Configure OpenJDK in IDE
+### Configure JDK in IDE
 The Poly Forest team uses the Zulu distribution for development.  Check the project's readme for the target version (typically 1.8).
-1. [Download and install](https://www.azul.com/downloads/zulu/) OpenJDK for your platform (1.8)
-2. In Intellij, via `File > Project Structure > SDKs`...
-3. Click the `+` icon.
-4. Select `JDK`.
-5. In the file dialog, browse to select the root directory of your zulu OpenJDK installation.
+1. In Intellij, via `File > Project Structure > SDKs`...
+2. Click the `+` icon.
+3. Select `JDK`.
+4. In the file dialog, browse to select the root directory of your zulu OpenJDK installation.
     - Windows > point to `C:\Program Files\Java\<jdk-root>`
     - MAC > point to `/Library/Java/JavaVirtualMachines/<jdk-root>/Contents/Home`
-6. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
+    - jabba > Refer to jabba documentation on where jdks are stored by jabba for your platform
+5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
