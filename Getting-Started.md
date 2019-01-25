@@ -56,15 +56,13 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
 
 #### Install
 
-_From a terminal..._  
-    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
+_From a [terminal](#mac-os-terminal)..._
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 #### Quick Reference
 
-_From a terminal..._  
-    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
+_From a [terminal](#mac-os-terminal)..._
 
 * **install**  
     `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -80,9 +78,16 @@ _From a terminal..._
 
 It aids in downloading, installing/uninstalling official Oracle or OpenJDK distros side-by-side, and switching out `JAVA_HOME` and its interaction with `PATH`.
 
-#### Install
+#### Install - MAC OS
 
-_From a terminal with [Homebrew](#homebrew)..._  
-    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
+_From a [terminal](#mac-os-terminal)..._
 
       brew install jabba
+
+#### Install - Other Platforms
+See [jabba](https://github.com/shyiko/jabba) documentation for easy installation.
+
+### MAC OS Terminal
+
+_To bring up a terminal..._
+    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
