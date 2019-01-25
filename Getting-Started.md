@@ -51,14 +51,31 @@ The Poly Forest team uses the Zulu distribution for development.  Check the proj
     - [jabba](#jabba) > Refer to jabba documentation on where jdks are stored by jabba for your platform
 5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
 
-#### Homebrew
+### Homebrew
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
-_Install it via..._
+## Install
+
+_From a terminal..._  
+    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-#### jabba
+## Quick Reference
+
+_From a terminal..._  
+    `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
+
+* **install**  
+    `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+* **uninstall**  
+    `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/uninstall)"`
+* **update Homebrew**  
+    `brew update`
+* **update all outdated packages**  
+    `brew upgrade`
+
+### jabba
 [jabba](https://github.com/shyiko/jabba) is a *cross-platform* JDK/JRE manager.
 
 It aids in downloading, installing/uninstalling official Oracle or OpenJDK distros side-by-side, and switching out `JAVA_HOME` and its interaction with `PATH`.
