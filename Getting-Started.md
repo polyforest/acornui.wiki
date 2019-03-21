@@ -10,26 +10,32 @@ _(optional/recommended)_
     
 \* Other IDEs besides Intellij are untested and not recommended unless a contributor has a passion for increasing support for their favorite IDE
 
-## Setup Acorn UI Project
+## Install a JDK
 
-1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)  
-    `git clone https://github.com/polyforest/acornui.git`
-2. Download and install a JDK for your platform (1.9+)\*
+Download a JDK for your platform (1.9+)\*
     - [Oracle's JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
     - [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)  
   
       _or just use_  
   
     - [jabba](#jabba)\**
-3. [Configure](#configure-project-structure) Project Structure in Intellij IDEA
-4. Setup an `ACORNUI_HOME` Path Variable to the `acornui` project root.  
-    _(Settings/Preferences > Appearance & Behavior > Path Variables)_
-5. Get dependencies  
-    _(Run > Run… > getDependencies.kts)_
 
-\* Acorn UI officially supports JDKs 1.9-1.11.x
+\* Acorn UI officially supports JDKs 1.9-1.11.x  
+The Poly Forest team uses the official Oracle distribution for development (11.0.2), but it should be compatible with OpenJDK as well.  The preferred OpenJDK distribution is Zulu.
 
 \** MAC users are encouraged to ease installation by using [Homebrew](#homebrew) to install [jabba](#jabba).
+
+## Setup Acorn UI Project
+
+1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)  
+    `git clone https://github.com/polyforest/acornui.git`
+2. Open the project in Intellij IDEA  
+   _(File > Open... > select `acornui` directory)_
+3. [Configure](#configure-project-structure) Project Structure
+4. Setup an `ACORNUI_HOME` Path Variable to the `acornui` directory  
+   _(Settings/Preferences > Appearance & Behavior > Path Variables)_
+5. Get Acorn UI dependencies  
+   _(Run > Run… > getDependencies.kts)_
 
 ---
 
@@ -70,7 +76,6 @@ Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's r
 3. Select `Kotlin SDK`.
 
 #### Configure JDK in IDE
-The Poly Forest team uses the Zulu distribution for development.  Check the project's readme for the target version.
 
 1. In Intellij, via `File > Project Structure > SDKs`...
 2. Click the `+` icon.
