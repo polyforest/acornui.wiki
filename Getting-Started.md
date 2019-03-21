@@ -6,7 +6,7 @@ Acorn UI currently requires to build an app's Acorn UI depedencies locally, so t
 _(optional/recommended)_
 
 [Download and install](https://www.jetbrains.com/idea/download) Intellij IDEA*  
-    _Both Ultimate and Community editions work with Acorn UI, however, Ultimate has better JS debugging support._
+_Both Ultimate and Community editions work with Acorn UI, however, Ultimate has better JS debugging support._
     
 \* Other IDEs besides Intellij are untested and not recommended unless a contributor has a passion for increasing support for their favorite IDE
 
@@ -64,9 +64,10 @@ The sections below are typically used by sections above to break down certain ta
 1. Open the root project folder in Intellij IDEA.
 2. Ensure the following in the Project's Structure:
 3. In Intellij IDEA, Open the project's root directory and ensure the following:
-    - Via `File > Project Structure > SDKs | Kotlin SDK` is listed.  
-    ...see [Install Kotlin SDK in IDE](#install-kotlin-sdk-in-ide)
-    - Via `File > Project Structure > Project | Project SDK` is `1.9`.  
+    - Via `File > Project Structure > SDKs | Kotlin SDK` is listed  
+    ...see [Install Kotlin SDK in IDE](#install-kotlin-sdk-in-ide) if it isn't
+    - Via `File > Project Structure > Project | Project SDK` is the project's target JDK version  
+    ...see [Configure JDK in IDE](#configure-jdk-in-ide) if it isn't
 
 #### Install Kotlin SDK in IDE
 Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
@@ -78,13 +79,13 @@ Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's r
 #### Configure JDK in IDE
 
 1. In Intellij, via `File > Project Structure > SDKs`...
-2. Click the `+` icon.
-3. Select `JDK`.
-4. In the file dialog, browse to select the root directory of your zulu OpenJDK installation.
+2. Click the `+` icon
+3. Select `JDK`
+4. In the file dialog, browse to select the root directory of your JDK installation
     - Windows > point to `C:\Program Files\Java\<jdk-root>`
     - MAC > point to `/Library/Java/JavaVirtualMachines/<jdk-root>/Contents/Home`
-    - [jabba](#jabba) > Refer to jabba documentation on where jdks are stored by jabba for your platform
-5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured.
+    - [jabba](#jabba) > Refer to jabba documentation on where jabba stores JDKs for your platform
+5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured
 
 ### Homebrew
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
