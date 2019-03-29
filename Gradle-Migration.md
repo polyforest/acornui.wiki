@@ -9,27 +9,27 @@ For general context on the Gradle migration at any given time, check out the fol
 
 ## Current Status
 
-##### Goals
+#### Goals
 - Confirm existing build logic while addressing critical client feedback and concerns.
 - Build and prioritize a backlog to get non-critical needs met as migration progresses (and beyond).
 
-##### Status
+#### Status
 
 - Suitable for development iteration.
 - May be missing nice-to-haves.
 - Opinionated customization is not recommended.*  
 *See [Implementation Context](#implementation-context) for details.
 
-##### Features
+#### Features
 
 - Removes CI dependency on the IDE to build.
 
-##### Limitations
+#### Limitations
 
 - Still requires users to have a local clone of Acorn UI
 - Still requires ACORNUI_HOME path variable in the IDE
 
-##### Implementation Context
+#### Implementation Context
 
 In its initial rollout, Acorn UI Gradle support is implemented solely via the Gradle DSL (Kotlin DSL) in order to allow for rapid iteration on feedback.
 
