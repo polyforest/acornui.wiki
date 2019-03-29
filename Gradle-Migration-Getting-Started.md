@@ -163,7 +163,7 @@ Acorn UI build will not install tools into app projects automatically.  To insta
 _(e.g. `basic/BasicAssets.fla` which is a sibling to `basic/resources` would usually be copied to `<app-root>/<app-module>/src/commonMain` as this will make it a sibling of `<app-root>/<app-module>/crc/commonMain/resources`)_
 
 ### Configure An App Project To Use Basic Starter Resources
-Given starter resource packs are simply stored in Acorn UI's VCS repo currently, Gradle needs to know where the local Acorn UI git repository is.
+Given starter resource packs are currently stored in Acorn UI's VCS repo, Gradle needs to know where the local Acorn UI git repository is.
 
 We will only need to set the required property once for the entire machine since we'll use global Gradle properties.
 
