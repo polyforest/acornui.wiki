@@ -21,16 +21,25 @@ Please consult the following table for invoking the Gradle wrapper on a particul
 ### Supported Tasks
 For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.
 
-| Goal | CLI Command | Output Location(s) | Notes |
-|---|---|---|---|
-| Build a fat jar      | `./gradlew clean app:jvmFatJar`            | Jar - `<project-root>/app/build/libs/app-jvm-<version-num>.jar`<br><br>Directory - `<project-root>/app/build/processedResources/allMain/dev` | Performs a clean, then builds a self-executing jar that contains all source dependencies and prepares a working directory of resources to be used with it at runtime.  **Does not** set execution rights necessary for the target platform (e.g. chmod). |
-| Build development JS | `./gradlew clean populateWebDirectory`     | Directory - `<project-root>/app/www`     | Performs a clean and then builds directory of processed dev sources and resources suitable for deployment to a web server. |
-| Build production JS  | `./gradlew clean populateProdWebDirectory` | Directory - `<project-root>/app/wwwDist` | Performs a clean and then builds directory of processed production sources and resources suitable for deployment to a web server. |
+| Goal | CLI Command | Output Location(s) |
+|---|---|---|
+| Build a fat jar*      | `./gradlew clean app:jvmFatJar`            | Jar - `<project-root>/app/build/libs/app-jvm-<version-num>.jar`<br><br>Directory - `<project-root>/app/build/processedResources/allMain/dev` |
+| Build development JS | `./gradlew clean populateWebDirectory`     | Directory - `<project-root>/app/www`     |
+| Build production JS  | `./gradlew clean populateProdWebDirectory` | Directory - `<project-root>/app/wwwDist` |
 
-#### Non-Standard Projects
+\* Coming soon
+
+### Notes Addendum
+**Build a fat jar** - Performs a clean, then builds a self-executing jar that contains all source dependencies and prepares a working directory of resources to be used with it at runtime.  **Does not** set execution rights necessary for the target platform (e.g. chmod).
+
+**Build development JS** - Performs a clean and then builds directory of processed dev sources and resources suitable for deployment to a web server.
+
+**Build production JS** - Performs a clean and then builds directory of processed production sources and resources suitable for deployment to a web server.
+
+## Non-Standard Projects
 Note the commands above assume a standard Acorn UI project setup, but some projects may change the name of their app module or support multiple apps in a single Gradle multi-project.
 
-##### Multiple apps
+### Multiple apps
 
 1.  Multiple Gradle Multi-Projects  
     Usually used when wanting to work on lots of Acorn UI apps in a single repo, but not necessarily build them together.
