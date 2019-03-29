@@ -1,12 +1,12 @@
-## Responsibilities
+# Responsibilities
 
 The dev environment uses Gradle for managing dependencies, post-processing source code (i.e. JS production code minification), and resource processing.
 
 It leans on the IDE for actual compilation as it is much faster for iteration due to the IDE build system's support for partial compiling based on tracking individual changes.
 
-Currently, JVM is recommended for rapid iteration since JS only uses Gradle for all dev environment building.
+Currently, **JVM is recommended for rapid iteration** since JS only uses Gradle for all dev environment building.
 
-### Example Flow
+## Example Flow
 
 ![Legend](images/Build_Flow_Legend.diag.png "Legend")
 
@@ -18,7 +18,7 @@ Currently, JVM is recommended for rapid iteration since JS only uses Gradle for 
 
 ![Running App Tests](images/Running_App_Tests.diag.png "Running App Tests")
 
-## Common Iteration Tasks
+# Common Iteration Tasks
 
 Given Gradle tasks follow their own naming conventions and the mixed environment responsibilities, run configs have been generated for all tasks to simplify developer interaction.
 
@@ -45,7 +45,7 @@ CI Build run configs allow developers to test exactly what CI will build.  This 
  
 **Note** - It's recommended to clean when switching between CI and non-CI building since it can cause extra long build times if the IDE and Gradle interfere with each other's caches.
 
-## Uncommon Tasks
+# Uncommon Tasks
 Uncommon tasks, if implemented, have been left to be run directly from the Gradle Tooling window (i.e. generating documentation).
 
 _None exist so far._
