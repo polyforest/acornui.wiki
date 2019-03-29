@@ -21,9 +21,9 @@ Please consult the following table for invoking the Gradle wrapper on a particul
 ### Supported Tasks
 For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.
 
-| Goal                 | CLI Command                                | Output Location(s)                         | Notes |
-|----------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---|
-| Build a fat jar      | `./gradlew clean app:jvmFatJar`            | Jar - `<project-root>/app/build/libs/app-jvm-<version-num>.jar`<br>Directory - `<project-root>/app/build/processedResources/allMain/dev` | Performs a clean, then builds a self-executing jar that contains all source dependencies and prepares a working directory of resources to be used with it at runtime.  **Does not** set execution rights necessary for the target platform (e.g. chmod). |
+| Goal | CLI Command | Output Location(s) | Notes |
+|---|---|---|---|
+| Build a fat jar      | `./gradlew clean app:jvmFatJar`            | Jar - `<project-root>/app/build/libs/app-jvm-<version-num>.jar`<br><br>Directory - `<project-root>/app/build/processedResources/allMain/dev` | Performs a clean, then builds a self-executing jar that contains all source dependencies and prepares a working directory of resources to be used with it at runtime.  **Does not** set execution rights necessary for the target platform (e.g. chmod). |
 | Build development JS | `./gradlew clean populateWebDirectory`     | Directory - `<project-root>/app/www`     | Performs a clean and then builds directory of processed dev sources and resources suitable for deployment to a web server. |
 | Build production JS  | `./gradlew clean populateProdWebDirectory` | Directory - `<project-root>/app/wwwDist` | Performs a clean and then builds directory of processed production sources and resources suitable for deployment to a web server. |
 
