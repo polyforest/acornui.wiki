@@ -51,6 +51,7 @@ Prep Acorn UI build process to be used easily in many projects
 - Intellij project template to kickstart new Acorn UI app projects
 
 ## Get Started!
-Developers should head over to the [getting started guide for Gradle migration](Gradle-Migration-Getting-Started.md) to setup a new development environment, or migrating an existing one.
+Developers should head over to the [[getting started guide for Gradle migration|Gradle-Migration-Getting-Started]] to setup a new development environment, or migrating an existing one.
 
-Build engineers will probably want to skip to the [Streamlined CI Reference](Streamlined-CI-Reference.md).  It provides a quick reference for critical information when integrating CI into an Acorn UI app project.
+Build engineers will probably want to skip to the [[Streamlined CI Reference|Streamlined-CI-Reference]]. It provides a
+quick reference for critical information when integrating CI into an Acorn UI app project.

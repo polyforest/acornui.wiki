@@ -18,7 +18,7 @@ An example of how collapsible sections are rendered has been included below.
 
 ## Setting Up a Fresh Environment
 
-1. Complete [Development Environment Setup](Getting-Started.md#Development-Environment-Setup) to prep a local Acorn UI repo
+1. Complete [Development Environment Setup](Getting-Started#Development-Environment-Setup) to prep a local Acorn UI repo
     
     1. In step 4...  
     <**DO NOT**> install and configure the Kotlin SDK  
