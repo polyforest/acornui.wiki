@@ -11,7 +11,7 @@ This document makes extensive use of hiding detail via collapsed sections and in
 
 An example of how collapsible sections are rendered has been included below.
  
- <details><summary><p><i><b>Context For Context</b></i></p></summary>
+ <details><summary><i><b>Context For Context</b></i></summary>
  
   Context is provided as a convenience since official documentation on a given topic is either unpublished, difficult to understand, and/or difficult to find.
  </details>
@@ -81,7 +81,7 @@ It assumes the user has already setup a local clone of Acorn UI and the App via 
 
 ### Import Gradle Project
 
-<details><summary><p><i><b>Context</b></i></p></summary>
+<details><summary><i><b>Context</b></i></summary>
 
 In order for users to be able to use Gradle with an IDE project, the IDE must import and link the Gradle project.  When a Gradle project is imported, the IDE populates various settings, Project Structure, etc by evaluating and gleaning information from the Gradle project.
 
@@ -103,7 +103,7 @@ Importing a Gradle project links the IDE project with the Gradle project which b
 
 #### Refreshing Gradle Provided Data
 
-<details><summary><p><i><b>Context</b></i></p></summary>
+<details><summary><i><b>Context</b></i></summary>
 
 Each time a piece of Gradle project provided data changes, the IDE will need to import those changes for them to have any effect on the IDE.  For IDE projects that are already linked to a Gradle project, this process is usually called refresh or sync.
 </details>
