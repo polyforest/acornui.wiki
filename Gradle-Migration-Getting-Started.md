@@ -38,7 +38,7 @@ Context is provided as a convenience since official documentation on a given top
     
 ## Migrating a Pre-Existing Environment
 
-Before proceeding, the user must have setup a local clone of Acorn UI and the App via [non-Gradle instructions](Getting-Started.md).
+Before proceeding, the user must have setup a local clone of Acorn UI and the App via [[non-Gradle instructions|Getting-Started.md]].
 
 ### Pre-Existing Acorn UI Project
 
@@ -69,8 +69,8 @@ Before proceeding, the user must have setup a local clone of Acorn UI and the Ap
 
 # Supplemental Reading
 
-- [Working in the Development Environment](Working-In-the-Dev-Environment.md) - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
-- [Streamlined CI Reference](Streamlined-CI-Reference.md) - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
+- [[Working in the Development Environment|Working-In-the-Dev-Environment.md]] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
+- [[Streamlined CI Reference|Streamlined-CI-Reference.md]] - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
 
 ---
 ---
