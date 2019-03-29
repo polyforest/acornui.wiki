@@ -1,4 +1,3 @@
-# Gradle Migration
 Good news!  Gradle migration has passed the internal dogfooding phase at Poly Forest.
 
 Gradle migration will roll out iteratively so that first-line users of Acorn UI can have strong agency in how build support shapes up.
