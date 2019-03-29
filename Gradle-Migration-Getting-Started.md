@@ -101,7 +101,7 @@ Importing a Gradle project links the IDE project with the Gradle project which b
 4. Click `OK`.
 5. Project should sync and a Gradle toolbar should appear in the rightmost tool tray.
 
-#### Refreshing Gradle Provided Data
+### Refreshing Gradle Provided Data
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -121,7 +121,7 @@ _Many actions cause Gradle project refresh/sync to run automatically and most de
 _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
 </details>
 
-#### Refresh Dependencies Manually
+### Refresh Dependencies Manually
 
 Usually all that is necessary is to [sync the Gradle project(#refreshing-gradle-provided-data)], but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
 
@@ -131,14 +131,14 @@ On some projects, syncing the entire project can be costly because the entire bu
 
 ![GradleRefreshDependenciesManually](images/GradleRefreshDependenciesManually.png "Manually Refresh Dependencies")
 
-#### Refresh Dependencies Automatically
+### Refresh Dependencies Automatically
 
 It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
 
 <!-- TODO | Get screenshot of dependency refresh auto-lod and review language of surrounding material for accuracy  -->
 _screenshot coming_
 
-#### Configuring Gradle Runner Settings
+### Configuring Gradle Runner Settings
 To support IDE building, ensure that building is not being delegated to Gradle in the IDE `Settings`/`Preferences` for the current project.
 
 ![GradleRunnerSettings](images/GradleRunnerSettings.png "Gradle Runner IDE Settings") 
@@ -162,7 +162,7 @@ _(e.g. `basic/BasicAssets.fla` which is a sibling to `basic/resources`
 would usually be copied to  
 `<app-root>/<app-module>/src/commonMain` as this will make it a sibling of `<app-root>/<app-module>/crc/commonMain/resources`)_
 
-#### Configure An App Project To Use Basic Starter Resources
+### Configure An App Project To Use Basic Starter Resources
 Given starter resource packs are simply stored in Acorn UI's VCS repo currently, Gradle needs to know where the local Acorn UI git repository is.
 
 We will only need to set the required property once for the entire machine since we'll use global Gradle properties.
@@ -177,7 +177,7 @@ We will only need to set the required property once for the entire machine since
 3. [Refresh the Gradle project](#refreshing-gradle-provided-data)  
    _([Refreshing dependencies](#refresh-dependencies-manually) may be required)_  
 
-#### Overriding a Starter Resource
+### Overriding a Starter Resource
 
 Resource packs are nothing more than directories.
 
