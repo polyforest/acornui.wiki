@@ -6,6 +6,17 @@ Build engineers will likely want to customize or augment the basic offering to s
 
 Acorn UI **does not** provide configuration for various CI servers.  Instead, it provides the typical tasks that can be called on a command line which is ubiquitously supported by most CI servers.
 
+# Prep
+Because Acorn UI releases and snapshot artifacts are not published to a repository yet, a local clone of Acorn UI targeting the commit desired is still required.
+
+1. Clone of `polyforest/acornui` and checkout the target commit desired.
+2. Clone of the Kapali repo.
+3. Put `ACORNUI_HOME=<full path to acornui project>` in global Gradle properties  
+   _(Global gradle properties are stored in `GRADLE_USER_HOME`, which defaults to `<HOME_DIRECTORY>/.gradle` when unset)_
+   
+    1. Windows => `%USERPROFILE%/.gradle/gradle.properties`
+    2. *nix => `~/.gradle/gradle.properties`
+
 # Reference
 
 ### Gradle Wrapper
@@ -19,7 +30,7 @@ Please consult the following table for invoking the Gradle wrapper on a particul
 | `gradlew.bat <task commands>` | `./gradlew <task command>` |
 
 ### Supported Tasks
-For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.
+For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.  All gradle commands should be run from `Kapali/Application/Frontend/`.
 
 | Goal | CLI Command | Output Location(s) |
 |---|---|---|
