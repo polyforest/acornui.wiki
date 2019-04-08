@@ -2,9 +2,6 @@
 
 All platforms follow the same main steps and platform specific methods are provided where necessary.
 
-_Note!  
-Currently, if an Acorn UI app uses starter resources it will require a local Acorn UI clone to get those resources.  In the future this limitation will be removed._
-
 ## Install an IDE
 _(optional/recommended)_
 
