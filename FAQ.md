@@ -3,7 +3,7 @@
 # Build - General
 
 <details>
-  <summary><h3 style="display: inline;">How to Configure the Project Structure in Intellij</h3></summary>
+  <summary><b>How to Configure the Project Structure in Intellij</b></summary>
 
   1. Open the root project folder in Intellij IDEA.
   2. Ensure the following in the Project's Structure:
@@ -17,7 +17,7 @@
 
 
 <details>
-  <summary><h3>How to Install Kotlin SDK in Intellij</h3></summary>
+  <summary><b>How to Install Kotlin SDK in Intellij</b></summary>
 
   Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
 
@@ -27,7 +27,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Configure JDK in Intellij</h3></summary>
+  <summary><b>How to Configure JDK in Intellij</b></summary>
 
   1. In Intellij, via `File > Project Structure > SDKs`...
   2. Click the `+` icon
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-  <summary><h3>What is Homebrew</h3></summary>
+  <summary><b>What is Homebrew</b></summary>
 
   [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
@@ -65,7 +65,7 @@
 </details>
 
 <details>
-  <summary><h3>What is Jabba</h3></summary>
+  <summary><b>What is Jabba</b></summary>
 
   [jabba](https://github.com/shyiko/jabba) is a *cross-platform* JDK/JRE manager.
 
@@ -82,7 +82,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Bring Up a Terminal on MAC</h3></summary>
+  <summary><b>How to Bring Up a Terminal on MAC</b></summary>
 
   _To bring up a terminal..._
       `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
@@ -91,7 +91,7 @@
 # Build - Gradle & Intellij
 
 <details>
-  <summary><h3>How To Setup Global Gradle Properties</h3></summary>
+  <summary><b>How To Setup Global Gradle Properties</b></summary>
 
   <details>
     <summary><i><b>Context</b></i></summary>
@@ -118,7 +118,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Import a Gradle Project</h3></summary>
+  <summary><b>How to Import a Gradle Project</b></summary>
 
   <details>
     <summary><i><b>Context</b></i></summary>
@@ -143,7 +143,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Refresh Gradle Provided Data in Intellij</h3></summary>
+  <summary><b>How to Refresh Gradle Provided Data in Intellij</b></summary>
 
   <details><summary><i><b>Context</b></i></summary>
 
@@ -166,7 +166,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Refresh Gradle Dependencies Manually in Intellij</h3></summary>
+  <summary><b>How to Refresh Gradle Dependencies Manually in Intellij</b></summary>
 
   <details>
     <summary><i><b>Context</b></i></summary>
@@ -182,7 +182,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Auto Re-load Dependencies as Intellij Detects Differences</h3></summary>
+  <summary><b>How to Auto Re-load Dependencies as Intellij Detects Differences</b></summary>
 
   It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
 
@@ -192,7 +192,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Configure Gradle Delegation Settings</h3></summary>
+  <summary><b>How to Configure Gradle Delegation Settings</b></summary>
 
   To support IDE building, ensure that building is not being delegated to Gradle in the IDE `Settings`/`Preferences` for the current project.
 
@@ -200,7 +200,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Publish Acorn UI Locally</h3></summary>
+  <summary><b>How to Publish Acorn UI Locally</b></summary>
 
   Since the IDE treats Acorn UI dependencies as external in app projects, those dependencies' artifacts must be published somewhere.
 
@@ -211,7 +211,7 @@
 </details>
 
 <details>
-  <summary><h3>What Are Starter Resources</h3></summary>
+  <summary><b>What Are Starter Resources</b></summary>
 
   Starter resources are available to get started with an Acorn UI app project quickly.  Colloquially, these are referred to as packs, but they are simply a directory that contain a resources directory and, optionally, tools for working with those resources.  They are opt-in.
 
@@ -223,7 +223,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Configure an App to Use Basic Starter Resources</h3></summary>
+  <summary><b>How to Configure an App to Use Basic Starter Resources</b></summary>
 
   Given starter resource packs are currently stored in Acorn UI's VCS repo, Gradle needs to know where the local Acorn UI git repository is.
 
@@ -244,7 +244,7 @@
 </details>
 
 <details>
-  <summary><h3>How to Override a Starter Resource</h3></summary>
+  <summary><b>How to Override a Starter Resource</b></summary>
 
   <details>
     <summary><i><b>Context</b></i></summary>
