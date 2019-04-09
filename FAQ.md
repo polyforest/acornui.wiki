@@ -1,6 +1,6 @@
 # Build - General
 
-### How to Configure the Project Structure in Intellij
+<details><summary><h3>How to Configure the Project Structure in Intellij</h3></summary>
 
 1. Open the root project folder in Intellij IDEA.
 2. Ensure the following in the Project's Structure:
@@ -10,6 +10,7 @@
     ...see [Configure JDK in IDE](#how-to-configure-jdk-in-intellij) if it isn't
 
 \* Step might be unnecessary, test without
+</details>
 
 ### How to Install Kotlin SDK in Intellij
 Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
