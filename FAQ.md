@@ -209,7 +209,7 @@
   
   Then users do not have to hunt down obscure tasks in various sub-projects to run them.
   
-  The only way it is accessible is by searching for `Display tasks inherited from sub-projects` via `Help > Find Action...`
+  The only way it is accessible is by searching for `Display tasks inherited from sub-projects` via `Help > Find Action...`.  Simply click the `ON|OFF` toggle button next to the option in the action search results.
   
   ![ShowTasksFromGradleSub-ProjectsInIntellij](images/Show_Tasks_From_Gradle_Sub-Projects_In_Intellij.png "Show Tasks From Gradle Sub-Projects In Intellij")
 </details>
