@@ -1,6 +1,6 @@
 # Build - General
 
-<details><summary><h3>How to Configure the Project Structure in Intellij</h3></summary>
+### <details><summary>How to Configure the Project Structure in Intellij</summary>
 
 1. Open the root project folder in Intellij IDEA.
 2. Ensure the following in the Project's Structure:
@@ -12,14 +12,17 @@
 \* Step might be unnecessary, test without
 </details>
 
-### How to Install Kotlin SDK in Intellij
+
+### <details><summary>How to Install Kotlin SDK in Intellij</summary>
+
 Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
 
 1. Via `File > Project Structure > SDKs`...
 2. Click the `+` icon.
 3. Select `Kotlin SDK`.
+</details>
 
-### How to Configure JDK in Intellij
+### <details><summary>How to Configure JDK in Intellij</summary>
 
 1. In Intellij, via `File > Project Structure > SDKs`...
 2. Click the `+` icon
@@ -29,8 +32,10 @@ Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's r
     - MAC > point to `/Library/Java/JavaVirtualMachines/<jdk-root>/Contents/Home`
     - [jabba](#what-is-jabba) > Refer to jabba documentation on where jabba stores JDKs for your platform
 5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured
+</details>
 
-### What is Homebrew
+### <details><summary>What is Homebrew</summary>
+
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
 #### How do I Install Homebrew
@@ -51,8 +56,10 @@ _From a [terminal](#how-to-bring-up-a-terminal-on-mac)..._
     `brew update`
 * **update all outdated packages**  
     `brew upgrade`
+</details>
 
-### What is Jabba
+### <details><summary>What is Jabba</summary>
+
 [jabba](https://github.com/shyiko/jabba) is a *cross-platform* JDK/JRE manager.
 
 It aids in downloading, installing/uninstalling official Oracle or OpenJDK distros side-by-side, and switching out `JAVA_HOME` and its interaction with `PATH`.
@@ -65,15 +72,17 @@ _From a [terminal](#how-to-bring-up-a-terminal-on-mac)..._
 
 #### How to Install jabba on a PC
 See [jabba](https://github.com/shyiko/jabba) documentation for easy installation.
+</details>
 
-### How to Bring Up a Terminal on MAC
+### <details><summary>How to Bring Up a Terminal on MAC</summary>
 
 _To bring up a terminal..._
     `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
+</details>
 
 # Build - Gradle & Intellij
 
-### How To Setup Global Gradle Properties
+### <details><summary>How To Setup Global Gradle Properties</summary>
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -96,8 +105,9 @@ _(only necessary if setting up a project to [use starter resources](#how-to-conf
    # <DO NOT> Use platform symbolic path variables such as `%USERPROFILE%` or `~`
    ACORNUI_HOME=<absolute-path-to-acornui-project-directory>
    ```
+</details>
 
-### How to Import a Gradle Project
+### <details><summary>How to Import a Gradle Project</summary>
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -118,8 +128,9 @@ Importing a Gradle project links the IDE project with the Gradle project which b
 ![GradleImportIDE](images/GradleImportIDE.png "Import Gradle Project Settings")
 4. Click `OK`.
 5. Project should sync and a Gradle toolbar should appear in the rightmost tool tray.
+</details>
 
-### How to Refresh Gradle Provided Data in Intellije
+### <details><summary>How to Refresh Gradle Provided Data in Intellij</summary>
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -138,8 +149,9 @@ _Many actions cause Gradle project refresh/sync to run automatically and most de
 
 _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
 </details>
+</details>
 
-### How to Refresh Gradle Dependencies Manually in Intellij
+### <details><summary>How to Refresh Gradle Dependencies Manually in Intellij</summary>
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -151,29 +163,36 @@ On some projects, syncing the entire project can be costly because the entire bu
 **To refresh dependencies manually, just select `Refresh dependencies` from the the right-click drop-down menu off of the root node in the Gradle Tool Window:**
 
 ![GradleRefreshDependenciesManually](images/GradleRefreshDependenciesManually.png "Manually Refresh Dependencies")
+</details>
 
-### How to Auto Re-load Dependencies as Intellij Detects Differences
+### <details><summary>How to Auto Re-load Dependencies as Intellij Detects Differences</summary>
 
 It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
 
 <!-- TODO | Get screenshot of dependency refresh auto-load and review language of surrounding material for accuracy  -->
 <!-- TODO | Show how to set this globally for future Gradle projects? -->
     screenshot coming!
+</details>
 
-### How to Configure Gradle Delegation Settings
+### <details><summary>How to Configure Gradle Delegation Settings</summary>
+
 To support IDE building, ensure that building is not being delegated to Gradle in the IDE `Settings`/`Preferences` for the current project.
 
-![GradleRunnerSettings](images/GradleRunnerSettings.png "Gradle Runner IDE Settings") 
+![GradleRunnerSettings](images/GradleRunnerSettings.png "Gradle Runner IDE Settings")
+</details>
 
-### How to Publish Acorn UI Locally
+### <details><summary>How to Publish Acorn UI Locally</summary>
+
 Since the IDE treats Acorn UI dependencies as external in app projects, those dependencies' artifacts must be published somewhere.
 
 Given Acorn UI isn't yet publishing its artifacts to an artifact repository, developers are required to publish them to their local Maven repository.  This is trivial with Gradle.
 
 **To publish Acorn UI locally, run the `publishToMavenLocal` task found in the `publishing` group from the Gradle Tool Window**  
 _(to run, double-click the task located at `acornui > acornui > Tasks > publishing > publishToMavenLocal`)_
+</details>
 
-### What Are Starter Resources
+### <details><summary>What Are Starter Resources</summary>
+
 Starter resources are available to get started with an Acorn UI app project quickly.  Colloquially, these are referred to as packs, but they are simply a directory that contain a resources directory and, optionally, tools for working with those resources.  They are opt-in.
 
 Currently, `basic` is the only available starter resource pack.
@@ -181,8 +200,10 @@ Currently, `basic` is the only available starter resource pack.
 Acorn UI build will not install tools into app projects automatically.  To install, it's recommended to copy/paste the tool from the resource pack to a destination in your project relative to resource directories that override starter assets with custom assets.
 
 _(e.g. `basic/BasicAssets.fla` which is a sibling to `basic/resources` would usually be copied to `<app-root>/<app-module>/src/commonMain` as this will make it a sibling of `<app-root>/<app-module>/crc/commonMain/resources`)_
+</details>
 
-### How to Configure an App to Use Basic Starter Resources
+### <details><summary>How to Configure an App to Use Basic Starter Resources</summary>
+
 Given starter resource packs are currently stored in Acorn UI's VCS repo, Gradle needs to know where the local Acorn UI git repository is.
 
 We will only need to set the required property once for the entire machine since we'll use global Gradle properties.
@@ -198,9 +219,10 @@ We will only need to set the required property once for the entire machine since
 2. Ensure `USE_BASIC_ASSETS=true` appears in the app project's properties `<APP_PROJECT>/gradle.properties`
 
 3. [Refresh the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij)  
-   _([Refreshing dependencies](#how-to-refresh-gradle-dependencies-manually-in-intellij) may be required)_  
+   _([Refreshing dependencies](#how-to-refresh-gradle-dependencies-manually-in-intellij) may be required)_
+</details>
 
-### How to Override a Starter Resource
+### <details><summary>How to Override a Starter Resource</summary>
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -216,3 +238,4 @@ If there's a conflict on a file by file basis, app resources win out over starte
 **To override an individual resource**, simply create a file with the same name in the same location relative to the resources subdirectory within the pack, but instead within one of the app's resource directories.  It's best illustrated by example.
  
 _(e.g. to replace `<starter_root>/resources/foo.txt` for all platforms, simply make `<project_root>/<app_module>/src/commonMain/resources/foo.txt`)_
+</details>
