@@ -1,7 +1,8 @@
 # Build - General
 
+<!-- Inline Anchors | Must create custom anchors in summary elements because headings css cannot be overwritten to use "display: inline;".  This means the arrow and the heading render on separate lines. -->
 <details>
-  <summary><b>How to Configure the Project Structure in Intellij</b></summary>
+  <summary><b><a href="how-to-configure-the-project-structure-in-intellij"></a>How to Configure the Project Structure in Intellij</b></summary>
 
   1. Open the root project folder in Intellij IDEA.
   2. Ensure the following in the Project's Structure:
@@ -15,7 +16,7 @@
 
 
 <details>
-  <summary><b>How to Install Kotlin SDK in Intellij</b></summary>
+  <summary><b><a href="how-to-install-kotlin-sdk-in-intellij"></a>How to Install Kotlin SDK in Intellij</b></summary>
 
   Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
 
@@ -25,7 +26,7 @@
 </details>
 
 <details>
-  <summary><b>How to Configure JDK in Intellij</b></summary>
+  <summary><b><a href="how-to-configure-jdk-in-intellij"></a>How to Configure JDK in Intellij</b></summary>
 
   1. In Intellij, via `File > Project Structure > SDKs`...
   2. Click the `+` icon
