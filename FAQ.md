@@ -1,24 +1,24 @@
 # Build - General
 
-### Configure Project Structure
+### How to Configure the Project Structure in Intellij
 
 1. Open the root project folder in Intellij IDEA.
 2. Ensure the following in the Project's Structure:
     - Via `File > Project Structure > SDKs | Kotlin SDK` is listed*  
-    ...see [Install Kotlin SDK in IDE](#install-kotlin-sdk-in-ide) if it isn't
+    ...see [Install Kotlin SDK in IDE](#how-to-install-kotlin-sdk-in-intellij) if it isn't
     - Via `File > Project Structure > Project | Project SDK` is the project's target JDK version  
-    ...see [Configure JDK in IDE](#configure-jdk-in-ide) if it isn't
+    ...see [Configure JDK in IDE](#how-to-configure-jdk-in-intellij) if it isn't
 
 \* Step might be unnecessary, test without
 
-### Install Kotlin SDK in IDE
+### How to Install Kotlin SDK in Intellij
 Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
 
 1. Via `File > Project Structure > SDKs`...
 2. Click the `+` icon.
 3. Select `Kotlin SDK`.
 
-### Configure JDK in IDE
+### How to Configure JDK in Intellij
 
 1. In Intellij, via `File > Project Structure > SDKs`...
 2. Click the `+` icon
@@ -26,21 +26,21 @@ Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's r
 4. In the file dialog, browse to select the root directory of your JDK installation
     - Windows > point to `C:\Program Files\Java\<jdk-root>`
     - MAC > point to `/Library/Java/JavaVirtualMachines/<jdk-root>/Contents/Home`
-    - [jabba](#jabba) > Refer to jabba documentation on where jabba stores JDKs for your platform
+    - [jabba](#what-is-jabba) > Refer to jabba documentation on where jabba stores JDKs for your platform
 5. Still in the `Project Structure` dialog, go to the `Project` pane and set the `Project SDK` to the one just configured
 
-### Homebrew
+### What is Homebrew
 [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
-#### Install
+#### How do I Install Homebrew
 
-_From a [terminal](#mac-os-terminal)..._
+_From a [terminal](#how-to-bring-up-a-terminal-on-mac)..._
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-#### Quick Reference
+#### What Are the Basic Commands of Homebrew
 
-_From a [terminal](#mac-os-terminal)..._
+_From a [terminal](#how-to-bring-up-a-terminal-on-mac)..._
 
 * **install**  
     `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -51,28 +51,28 @@ _From a [terminal](#mac-os-terminal)..._
 * **update all outdated packages**  
     `brew upgrade`
 
-### jabba
+### What is Jabba
 [jabba](https://github.com/shyiko/jabba) is a *cross-platform* JDK/JRE manager.
 
 It aids in downloading, installing/uninstalling official Oracle or OpenJDK distros side-by-side, and switching out `JAVA_HOME` and its interaction with `PATH`.
 
-#### Install - MAC OS
+#### How to Install jabba on MAC
 
-_From a [terminal](#mac-os-terminal)..._
+_From a [terminal](#how-to-bring-up-a-terminal-on-mac)..._
 
       brew install jabba
 
-#### Install - Other Platforms
+#### How to Install jabba on a PC
 See [jabba](https://github.com/shyiko/jabba) documentation for easy installation.
 
-### MAC OS Terminal
+### How to Bring Up a Terminal on MAC
 
 _To bring up a terminal..._
     `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
 
 # Build - Gradle & Intellij
 
-### How Do I Setup Global Gradle Properties
+### How To Setup Global Gradle Properties
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -80,7 +80,7 @@ Global Gradle properties affect **all** projects on the machine.  As such this o
 </details>
 
 **To setup Gradle's global properties:**
-_(only necessary if setting up a project to [use starter resources](#configure-an-app-project-to-use-basic-starter-resources)_
+_(only necessary if setting up a project to [use starter resources](#how-to-configure-an-app-project-to-use-basic-starter-resources)_
 
 1. Open up the global `gradle.properties` file to edit  
    _(Stored at `GRADLE_USER_HOME/gradle.properties`, which defaults to `<HOME_DIRECTORY>/.gradle/gradle.properties` when `GRADLE_USER_HOME` is unset)_
@@ -96,13 +96,13 @@ _(only necessary if setting up a project to [use starter resources](#configure-a
    ACORNUI_HOME=<absolute-path-to-acornui-project-directory>
    ```
 
-### Import Gradle Project
+### How to Import a Gradle Project
 
 <details><summary><i><b>Context</b></i></summary>
 
 In order for users to be able to use Gradle with an IDE project, the IDE must import and link the Gradle project.  When a Gradle project is imported, the IDE populates various settings, Project Structure, etc by evaluating and gleaning information from the Gradle project.
 
-It also makes the Gradle Tool Window available _(see [Refreshing Gradle Provided Data](#refreshing-gradle-provided-data) for a screenshot)_.  When a user runs a task from this window directly, Gradle will always be the runner, regardless of the [build action delegation setting](#configuring-gradle-runner-settings).
+It also makes the Gradle Tool Window available _(see [Refreshing Gradle Provided Data](#how-to-refresh-gradle-provided-data-in-intellij) for a screenshot)_.  When a user runs a task from this window directly, Gradle will always be the runner, regardless of the [build action delegation setting](#how-to-configure-gradle-delegation-settings).
   
 Importing a Gradle project links the IDE project with the Gradle project which basically means now the IDE will remember all of the settings derived from Gradle, and make the Gradle Tool Window available automatically when the IDE project is re-opened.
 </details>
@@ -118,7 +118,7 @@ Importing a Gradle project links the IDE project with the Gradle project which b
 4. Click `OK`.
 5. Project should sync and a Gradle toolbar should appear in the rightmost tool tray.
 
-### Refreshing Gradle Provided Data
+### How to Refresh Gradle Provided Data in Intellije
 
 <details><summary><i><b>Context</b></i></summary>
 
@@ -138,11 +138,11 @@ _Many actions cause Gradle project refresh/sync to run automatically and most de
 _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
 </details>
 
-### Refresh Dependencies Manually
+### How to Refresh Gradle Dependencies Manually in Intellij
 
 <details><summary><i><b>Context</b></i></summary>
 
-Usually all that is necessary is to [sync the Gradle project](#refreshing-gradle-provided-data), but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
+Usually all that is necessary is to [sync the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij), but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
 
 On some projects, syncing the entire project can be costly because the entire build must be evaluated by Gradle and the IDE instead of just the dependencies.
 </details>
@@ -151,7 +151,7 @@ On some projects, syncing the entire project can be costly because the entire bu
 
 ![GradleRefreshDependenciesManually](images/GradleRefreshDependenciesManually.png "Manually Refresh Dependencies")
 
-### Refresh Dependencies Automatically
+### How to Auto Re-load Dependencies as Intellij Detects Differences
 
 It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
 
@@ -159,12 +159,12 @@ It's always convenient to opt into the IDE auto-loading dependencies.  This sett
 <!-- TODO | Show how to set this globally for future Gradle projects? -->
     screenshot coming!
 
-### Configuring Gradle Runner Settings
+### How to Configure Gradle Delegation Settings
 To support IDE building, ensure that building is not being delegated to Gradle in the IDE `Settings`/`Preferences` for the current project.
 
 ![GradleRunnerSettings](images/GradleRunnerSettings.png "Gradle Runner IDE Settings") 
 
-### Publish Acorn UI Locally
+### How to Publish Acorn UI Locally
 Since the IDE treats Acorn UI dependencies as external in app projects, those dependencies' artifacts must be published somewhere.
 
 Given Acorn UI isn't yet publishing its artifacts to an artifact repository, developers are required to publish them to their local Maven repository.  This is trivial with Gradle.
@@ -172,7 +172,7 @@ Given Acorn UI isn't yet publishing its artifacts to an artifact repository, dev
 **To publish Acorn UI locally, run the `publishToMavenLocal` task found in the `publishing` group from the Gradle Tool Window**  
 _(to run, double-click the task located at `acornui > acornui > Tasks > publishing > publishToMavenLocal`)_
 
-### Using Starter Resources
+### What Are Starter Resources
 Starter resources are available to get started with an Acorn UI app project quickly.  Colloquially, these are referred to as packs, but they are simply a directory that contain a resources directory and, optionally, tools for working with those resources.  They are opt-in.
 
 Currently, `basic` is the only available starter resource pack.
@@ -181,7 +181,7 @@ Acorn UI build will not install tools into app projects automatically.  To insta
 
 _(e.g. `basic/BasicAssets.fla` which is a sibling to `basic/resources` would usually be copied to `<app-root>/<app-module>/src/commonMain` as this will make it a sibling of `<app-root>/<app-module>/crc/commonMain/resources`)_
 
-### Configure An App Project To Use Basic Starter Resources
+### How to Configure an App to Use Basic Starter Resources
 Given starter resource packs are currently stored in Acorn UI's VCS repo, Gradle needs to know where the local Acorn UI git repository is.
 
 We will only need to set the required property once for the entire machine since we'll use global Gradle properties.
@@ -196,10 +196,10 @@ We will only need to set the required property once for the entire machine since
     
 2. Ensure `USE_BASIC_ASSETS=true` appears in the app project's properties `<APP_PROJECT>/gradle.properties`
 
-3. [Refresh the Gradle project](#refreshing-gradle-provided-data)  
-   _([Refreshing dependencies](#refresh-dependencies-manually) may be required)_  
+3. [Refresh the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij)  
+   _([Refreshing dependencies](#how-to-refresh-gradle-dependencies-manually-in-intellij) may be required)_  
 
-### Overriding a Starter Resource
+### How to Override a Starter Resource
 
 <details><summary><i><b>Context</b></i></summary>
 

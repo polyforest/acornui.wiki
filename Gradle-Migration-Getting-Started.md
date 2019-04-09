@@ -19,7 +19,7 @@ Download a JDK for your platform (1.9+)\*
   
    _or just use_  
   
-   - [jabba](#jabba)\**
+   - [jabba](#what-is-jabba)\**
 
 \* Acorn UI officially supports JDKs 1.9-1.11.x  
 
@@ -28,7 +28,7 @@ Download a JDK for your platform (1.9+)\*
 The Poly Forest team uses the official Oracle distribution for development (11.0.2), but it should be compatible with OpenJDK as well.  The preferred OpenJDK distribution is Zulu.
 </details>
 
-\** MAC users are encouraged to ease installation by using [Homebrew](FAQ.md#homebrew) to install [jabba](FAQ.md#jabba).
+\** MAC users are encouraged to ease installation by using [Homebrew](FAQ.md#what-is-homebrew) to install [jabba](FAQ.md#what-is-jabba).
 
 ## Create a New App Project
 
@@ -38,14 +38,14 @@ TBD
 
 1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)*  
     `git clone https://github.com/polyforest/acornui.git`
-2. [Setup global Gradle properties](FAQ.md#how-do-i-setup-global-gradle-properties)*
+2. [Setup global Gradle properties](FAQ.md#how-to-setup-global-gradle-properties)*
 3. Clone the app's repo
 4. Open the project in Intellij IDEA  
    _(File > Open... > select the app's root directory)_
-5. [Make sure the project is configured correctly](FAQ.md#configure-project-structure)  
-6. Configure the app project to [use starter resources](FAQ.md#using-starter-resources)*
+5. [Make sure the project is configured correctly](FAQ.md#how-to-configure-the-project-structure-in-intellij)  
+6. Configure the app project to [use starter resources](FAQ.md#what-are-starter-resources)*
 
-7. [Link the IDE project to Gradle](FAQ.md#import-gradle-project)
+7. [Link the IDE project to Gradle](FAQ.md#how-to-import-a-gradle-project)
 
 _\* **Optional** - Only required if app uses starter resources and only required once per machine.  
 Please see app project's documentation to see if it uses starter resources._
