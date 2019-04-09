@@ -1,5 +1,3 @@
-<link href="./FAQ.css" rel="stylesheet"></link>
-
 # Build - General
 
 <details>
