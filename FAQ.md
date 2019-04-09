@@ -189,9 +189,7 @@
   
   However, this setting can only be set when the IDE detects a dependency change and places a small blue ribbon dialog in the top of the current editor tab.
 
-  <!-- TODO | Get screenshot of dependency refresh auto-load and review language of surrounding material for accuracy  -->
-  <!-- TODO | Show how to set this globally for future Gradle projects? -->
-      screenshot coming!
+  ![GradleDependenciesAuto-Reload](images/GradleDependenciesAuto-Reload.png "Gradle Dependencies Auto-Reload Ribbon")
 </details>
 
 <details>
