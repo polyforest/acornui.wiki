@@ -154,12 +154,13 @@
 
   ![GradleRefreshIDE](images/GradleRefreshIDE.png "Gradle Refresh")
 
-<details>
-  <summary><i><b>Note!</b></i></summary>
+  <details>
+    <summary><i><b>Note!</b></i></summary>
 
-  _Many actions cause Gradle project refresh/sync to run automatically and most developers won't need to do this manually in the course of normal iteration._
+    _Many actions cause Gradle project refresh/sync to run automatically and most developers won't need to do this manually in the course of normal iteration._
 
-  _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
+    _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
+    </details>
   </details>
 </details>
 
