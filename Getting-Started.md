@@ -24,7 +24,7 @@ Download a JDK for your platform (1.9+)\*
 \* Acorn UI officially supports JDKs 1.9-1.11.x  
 
 <details>
-  <summary><h3>...what Poly Forest uses</h3></summary>
+  <summary>...what Poly Forest uses</summary>
 
   The Poly Forest team uses the official Oracle distribution for development (11.0.2), but it should be compatible with OpenJDK as well.  The preferred OpenJDK distribution is Zulu.
 </details>
