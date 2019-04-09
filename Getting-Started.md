@@ -45,8 +45,8 @@ TBD
    _(File > Open... > select the app's root directory)_
 5. [Make sure the project is configured correctly](./FAQ#how-to-configure-the-project-structure-in-intellij)  
 6. Configure the app project to [use starter resources](./FAQ#what-are-starter-resources)*
-
 7. [Link the IDE project to Gradle](./FAQ#how-to-import-a-gradle-project)
+8. [Set Intellij Project settings to **not** delegate build actions to Gradle](./FAQ#how-to-configure-gradle-delegation-settings)
 
 _\* **Optional** - Only required if app uses starter resources and only required once per machine.  
 Please see app project's documentation to see if it uses starter resources._
