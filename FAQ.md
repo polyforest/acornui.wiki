@@ -2,7 +2,7 @@
 
 <!-- Inline Anchors | Must create custom anchors in summary elements because headings css cannot be overwritten to use "display: inline;".  This means the arrow and the heading render on separate lines. -->
 <details>
-  <summary><b><a href="how-to-configure-the-project-structure-in-intellij"></a>How to Configure the Project Structure in Intellij</b></summary>
+  <summary><b><a name="how-to-configure-the-project-structure-in-intellij"></a>How to Configure the Project Structure in Intellij</b></summary>
 
   1. Open the root project folder in Intellij IDEA.
   2. Ensure the following in the Project's Structure:
@@ -16,7 +16,7 @@
 
 
 <details>
-  <summary><b><a href="how-to-install-kotlin-sdk-in-intellij"></a>How to Install Kotlin SDK in Intellij</b></summary>
+  <summary><b><a name="how-to-install-kotlin-sdk-in-intellij"></a>How to Install Kotlin SDK in Intellij</b></summary>
 
   Kotlin SDK is bundled with Intellij IDEA's Kotlin plugin.  Check the project's readme for the target version.
 
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-  <summary><b><a href="how-to-configure-jdk-in-intellij"></a>How to Configure JDK in Intellij</b></summary>
+  <summary><b><a name="how-to-configure-jdk-in-intellij"></a>How to Configure JDK in Intellij</b></summary>
 
   1. In Intellij, via `File > Project Structure > SDKs`...
   2. Click the `+` icon
@@ -39,7 +39,7 @@
 </details>
 
 <details>
-  <summary><b>What is Homebrew</b></summary>
+  <summary><b><a name="what-is-homebrew"></a>What is Homebrew</b></summary>
 
   [Homebrew](https://brew.sh/) is a package manager for MACOS.
 
@@ -64,7 +64,7 @@
 </details>
 
 <details>
-  <summary><b>What is Jabba</b></summary>
+  <summary><b><a name="what-is-jabba"></a>What is Jabba</b></summary>
 
   [jabba](https://github.com/shyiko/jabba) is a *cross-platform* JDK/JRE manager.
 
@@ -81,7 +81,7 @@
 </details>
 
 <details>
-  <summary><b>How to Bring Up a Terminal on MAC</b></summary>
+  <summary><b><a name="how-to-bring-up-a-terminal-on-mac"></a>How to Bring Up a Terminal on MAC</b></summary>
 
   _To bring up a terminal..._
       `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
@@ -90,7 +90,7 @@
 # Build - Gradle & Intellij
 
 <details>
-  <summary><b>How To Setup Global Gradle Properties</b></summary>
+  <summary><b><a name="how-to-setup-global-gradle-properties"></a>How To Setup Global Gradle Properties</b></summary>
 
   <details>
     <summary><i>Context</i></summary>
@@ -117,7 +117,7 @@
 </details>
 
 <details>
-  <summary><b>How to Import a Gradle Project</b></summary>
+  <summary><b><a name="how-to-import-a-gradle-project"></a>How to Import a Gradle Project</b></summary>
 
   <details>
     <summary><i>Context</i></summary>
@@ -142,7 +142,7 @@
 </details>
 
 <details>
-  <summary><b>How to Refresh Gradle Provided Data in Intellij</b></summary>
+  <summary><b><a name="how-to-refresh-gradle-provided-data-in-intellij"></a>How to Refresh Gradle Provided Data in Intellij</b></summary>
 
   <details><summary><i>Context</i></summary>
 
@@ -166,7 +166,7 @@
 </details>
 
 <details>
-  <summary><b>How to Refresh Gradle Dependencies Manually in Intellij</b></summary>
+  <summary><b><a name="how-to-refresh-gradle-dependencies-manually-in-intellij"></a>How to Refresh Gradle Dependencies Manually in Intellij</b></summary>
 
   <details>
     <summary><i>Context</i></summary>
@@ -182,7 +182,7 @@
 </details>
 
 <details>
-  <summary><b>How to Auto Re-load Dependencies as Intellij Detects Differences</b></summary>
+  <summary><b><a name="how-to-auto-re-load-dependencies-as-intellij-detects-differences"></a>How to Auto Re-load Dependencies as Intellij Detects Differences</b></summary>
 
   It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
 
@@ -192,7 +192,7 @@
 </details>
 
 <details>
-  <summary><b>How to Configure Gradle Delegation Settings</b></summary>
+  <summary><b><a name="how-to-configure-gradle-delegation-settings"></a>How to Configure Gradle Delegation Settings</b></summary>
 
   To support IDE building, ensure that building is not being delegated to Gradle in the IDE `Settings`/`Preferences` for the current project.
 
@@ -200,7 +200,7 @@
 </details>
 
 <details>
-  <summary><b>How to Publish Acorn UI Locally</b></summary>
+  <summary><b><a name="how-to-publish-acorn-ui-locally"></a>How to Publish Acorn UI Locally</b></summary>
 
   Since the IDE treats Acorn UI dependencies as external in app projects, those dependencies' artifacts must be published somewhere.
 
@@ -211,7 +211,7 @@
 </details>
 
 <details>
-  <summary><b>What Are Starter Resources</b></summary>
+  <summary><b><a name="what-are-starter-resources"></a>What Are Starter Resources</b></summary>
 
   Starter resources are available to get started with an Acorn UI app project quickly.  Colloquially, these are referred to as packs, but they are simply a directory that contain a resources directory and, optionally, tools for working with those resources.  They are opt-in.
 
@@ -223,7 +223,7 @@
 </details>
 
 <details>
-  <summary><b>How to Configure an App to Use Basic Starter Resources</b></summary>
+  <summary><b><a name="how-to-configure-an-app-to-use-basic-starter-resources"></a>How to Configure an App to Use Basic Starter Resources</b></summary>
 
   Given starter resource packs are currently stored in Acorn UI's VCS repo, Gradle needs to know where the local Acorn UI git repository is.
 
@@ -244,7 +244,7 @@
 </details>
 
 <details>
-  <summary><b>How to Override a Starter Resource</b></summary>
+  <summary><b><a name="how-to-override-a-starter-resources"></a>How to Override a Starter Resource</b></summary>
 
   <details>
     <summary><i>Context</i></summary>
