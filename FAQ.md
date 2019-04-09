@@ -1,7 +1,9 @@
+<link href="FAQ.css" rel="stylesheet"></link>
+
 # Build - General
 
-### <details>
-  <summary>How to Configure the Project Structure in Intellij</summary>
+<details>
+  <summary><h3>How to Configure the Project Structure in Intellij</h3></summary>
 
   1. Open the root project folder in Intellij IDEA.
   2. Ensure the following in the Project's Structure:
