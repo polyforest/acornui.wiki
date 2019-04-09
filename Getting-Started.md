@@ -29,7 +29,7 @@ Download a JDK for your platform (1.9+)\*
   The Poly Forest team uses the official Oracle distribution for development (11.0.2), but it should be compatible with OpenJDK as well.  The preferred OpenJDK distribution is Zulu.
 </details>
 
-\** MAC users are encouraged to ease installation by using [Homebrew](../FAQ#what-is-homebrew) to install [jabba](../FAQ#what-is-jabba).
+\** MAC users are encouraged to ease installation by using [Homebrew](./FAQ#what-is-homebrew) to install [jabba](./FAQ#what-is-jabba).
 
 ## Create a New App Project
 
@@ -39,14 +39,14 @@ TBD
 
 1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)*  
     `git clone https://github.com/polyforest/acornui.git`
-2. [Setup global Gradle properties](../FAQ#how-to-setup-global-gradle-properties)*
+2. [Setup global Gradle properties](./FAQ#how-to-setup-global-gradle-properties)*
 3. Clone the app's repo
 4. Open the project in Intellij IDEA  
    _(File > Open... > select the app's root directory)_
-5. [Make sure the project is configured correctly](../FAQ#how-to-configure-the-project-structure-in-intellij)  
-6. Configure the app project to [use starter resources](../FAQ#what-are-starter-resources)*
+5. [Make sure the project is configured correctly](./FAQ#how-to-configure-the-project-structure-in-intellij)  
+6. Configure the app project to [use starter resources](./FAQ#what-are-starter-resources)*
 
-7. [Link the IDE project to Gradle](../FAQ#how-to-import-a-gradle-project)
+7. [Link the IDE project to Gradle](./FAQ#how-to-import-a-gradle-project)
 
 _\* **Optional** - Only required if app uses starter resources and only required once per machine.  
 Please see app project's documentation to see if it uses starter resources._
@@ -54,5 +54,5 @@ Please see app project's documentation to see if it uses starter resources._
 # Supplemental Reading
 
 - [[Working in the Development Environment|Working-In-the-Dev-Environment]] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
-- [[FAQ|FAQ]] - The [build section](../FAQ#build-general) holds a lot of one-off reference documentation breaking down common IDE+Gradle configuration tasks.
+- [[FAQ|FAQ]] - The [build section](./FAQ#build-general) holds a lot of one-off reference documentation breaking down common IDE+Gradle configuration tasks.
 - [[Streamlined CI Reference|Streamlined-CI-Reference]] - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
