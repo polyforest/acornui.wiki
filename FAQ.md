@@ -203,6 +203,18 @@
 </details>
 
 <details>
+  <summary><b><a name="how-to-show-inherited-tasks-from-sub-projects-in-gradle-tool-window"></a>How to Show Inherited Tasks From Sub-Projects in Gradle Tool Window</summary>
+  
+  While not always available, this setting is recommended.  It allows users to execute tasks only found in sub-projects (non top-level nodes in the Gradle Tool window) from the root node.
+  
+  Then users do not have to hunt down obscure tasks in various sub-projects to run them.
+  
+  The only way it is accessible is by searching for `Display tasks inherited from sub-projects` via `Help > Find Action...`
+  
+  ![ShowTasksFromGradleSub-ProjectsInIntellij](images/Show_Tasks_From_Gradle_Sub-Projects_In_Intellij.png "Show Tasks From Gradle Sub-Projects In Intellij")
+</details>
+
+<details>
   <summary><b><a name="how-to-publish-acorn-ui-locally"></a>How to Publish Acorn UI Locally</b></summary>
 
   Since the IDE treats Acorn UI dependencies as external in app projects, those dependencies' artifacts must be published somewhere.
