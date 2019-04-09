@@ -1,4 +1,4 @@
-# Build - General
+## Build - General
 
 <!-- Inline Anchors | Must create custom anchors in summary elements because headings css cannot be overwritten to use "display: inline;".  This means the arrow and the heading render on separate lines. -->
 <details>
@@ -87,7 +87,7 @@
       `CMD+SPACEBAR` --> `Terminal` (and autocomplete)
 </details>
 
-# Build - Gradle & Intellij
+## Build - Gradle & Intellij
 
 <details>
   <summary><b><a name="how-to-setup-global-gradle-properties"></a>How To Setup Global Gradle Properties</b></summary>
