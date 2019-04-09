@@ -102,7 +102,8 @@
   _(only necessary if setting up a project to [use starter resources](#how-to-configure-an-app-to-use-basic-starter-resources)_
 
   1. Open up the global `gradle.properties` file to edit  
-     _(Stored at `GRADLE_USER_HOME/gradle.properties`, which defaults to `<HOME_DIRECTORY>/.gradle/gradle.properties` when `GRADLE_USER_HOME` is unset)_
+     _(stored at `GRADLE_USER_HOME/gradle.properties`,  
+     defaults to `<HOME_DIRECTORY>/.gradle/gradle.properties` when `GRADLE_USER_HOME` is unset)_
 
       1. Windows => `%USERPROFILE%/.gradle/gradle.properties`
       2. For MAC/*nix => `~/.gradle/gradle.properties`  
