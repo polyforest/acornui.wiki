@@ -55,4 +55,5 @@ Please see app project's documentation to see if it uses starter resources._
 
 - [[Working in the Development Environment|Working-In-the-Dev-Environment]] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
 - [[FAQ|FAQ]] - The [build section](./FAQ#build---general) holds a lot of one-off reference documentation breaking down common IDE+Gradle configuration tasks.
+  - Certainly check out [how to enable dependency auto-reloading in Intellij](./FAQ#how-to-auto-re-load-dependencies-as-intellij-detects-differences)
 - [[Streamlined CI Reference|Streamlined-CI-Reference]] - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
