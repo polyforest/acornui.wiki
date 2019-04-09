@@ -184,7 +184,9 @@
 <details>
   <summary><b><a name="how-to-auto-re-load-dependencies-as-intellij-detects-differences"></a>How to Auto Re-load Dependencies as Intellij Detects Differences</b></summary>
 
-  It's always convenient to opt into the IDE auto-loading dependencies.  This setting can only be set when the IDE detects a dependency change and places a small ribbon style pop-up in the top of the current editor tab.
+  It's always convenient and recommended to opt into the IDE auto-loading dependencies when they change.
+  
+  However, this setting can only be set when the IDE detects a dependency change and places a small blue ribbon dialog in the top of the current editor tab.
 
   <!-- TODO | Get screenshot of dependency refresh auto-load and review language of surrounding material for accuracy  -->
   <!-- TODO | Show how to set this globally for future Gradle projects? -->
