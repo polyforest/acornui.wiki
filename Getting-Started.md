@@ -1,6 +1,6 @@
 # Development Environment Setup
 
-Acorn UI currently requires to build an app's Acorn UI depedencies locally, so this guide will walk through setting up this aspect before moving on to either [creating a new app project](#create-a-new-app-project) or [working with a pre-existing app project](#open-pre-existing-app-project).
+All platforms follow the same main steps and platform specific methods are provided where necessary.
 
 ## Install an IDE
 _(optional/recommended)_
@@ -13,53 +13,45 @@ _Both Ultimate and Community editions work with Acorn UI, however, Ultimate has 
 ## Install a JDK
 
 Download a JDK for your platform (1.9+)\*
-    - [Oracle's JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
-    - [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)  
+
+  - [Oracle's JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
+  - [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)  
   
-      _or just use_  
+   _or just use_  
   
-    - [jabba](#what-is-jabba)\**
+   - [jabba](#what-is-jabba)\**
 
 \* Acorn UI officially supports JDKs 1.9-1.11.x  
+
+<details><summary>...what Poly Forest uses</summary>
+
 The Poly Forest team uses the official Oracle distribution for development (11.0.2), but it should be compatible with OpenJDK as well.  The preferred OpenJDK distribution is Zulu.
+</details>
 
-\** MAC users are encouraged to ease installation by using [Homebrew](#homebrew) to install [jabba](#what-is-jabba).
-
-## Setup Acorn UI Project
-
-1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)  
-    `git clone https://github.com/polyforest/acornui.git`
-2. Open the project in Intellij IDEA  
-   _(File > Open... > select `acornui` directory)_
-3. [Configure](#how-to-configure-the-project-structure-in-intellij) Project Structure
-4. Setup an `ACORNUI_HOME` Path Variable to the `acornui` directory  
-   _(Settings/Preferences > Appearance & Behavior > Path Variables)_
-5. Get Acorn UI dependencies  
-   _(Run > Run… > getDependencies.kts)_
-
----
-
-Now that the Acorn UI project is configured, it's possible to [create a new app project](#create-a-new-app-project) or [work with a pre-existing app](#open-pre-existing-app-project).
+\** MAC users are encouraged to ease installation by using [Homebrew](FAQ.md#what-is-homebrew) to install [jabba](FAQ.md#what-is-jabba).
 
 ## Create a New App Project
-_Given a functioning [Acorn UI dev environment](#development-environment-setup)..._
 
 TBD
 
 ## Open Pre-Existing App Project
-_Given a functioning [Acorn UI dev environment](#development-environment-setup)..._
 
-[Configure](#how-to-configure-the-project-structure-in-intellij) the app project's Project Structure in Intellij IDEA.
+1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)*  
+    `git clone https://github.com/polyforest/acornui.git`
+2. [Setup global Gradle properties](FAQ.md#how-to-setup-global-gradle-properties)*
+3. Clone the app's repo
+4. Open the project in Intellij IDEA  
+   _(File > Open... > select the app's root directory)_
+5. [Make sure the project is configured correctly](FAQ.md#how-to-configure-the-project-structure-in-intellij)  
+6. Configure the app project to [use starter resources](FAQ.md#what-are-starter-resources)*
 
-# Troubleshooting Reference
-If you experience any issues, this section should help you through it.  If what you've experienced isn't here, please contribute!
+7. [Link the IDE project to Gradle](FAQ.md#how-to-import-a-gradle-project)
 
----
+_\* **Optional** - Only required if app uses starter resources and only required once per machine.  
+Please see app project's documentation to see if it uses starter resources._
 
-# Miscellaneous Reference
-The sections below are typically used by sections above to break down certain tasks.
+# Supplemental Reading
 
-
-
-
-
+- [[Working in the Development Environment|Working-In-the-Dev-Environment]] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
+- [[FAQ|FAQ]] - The [build section](FAQ.md#build-general) holds a lot of one-off reference documentation breaking down common IDE+Gradle configuration tasks.
+- [[Streamlined CI Reference|Streamlined-CI-Reference]] - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
