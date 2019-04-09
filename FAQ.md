@@ -92,7 +92,7 @@
   <summary><b>How To Setup Global Gradle Properties</b></summary>
 
   <details>
-    <summary><i><b>Context</b></i></summary>
+    <summary><i>Context</i></summary>
 
     Global Gradle properties affect **all** projects on the machine.  As such this only needs to be done once per machine. See [Gradle Documentation](https://docs.gradle.org/current/userguide/build_environment.html) for more information.
   </details>
@@ -119,7 +119,7 @@
   <summary><b>How to Import a Gradle Project</b></summary>
 
   <details>
-    <summary><i><b>Context</b></i></summary>
+    <summary><i>Context</i></summary>
 
     In order for users to be able to use Gradle with an IDE project, the IDE must import and link the Gradle project.  When a Gradle project is imported, the IDE populates various settings, Project Structure, etc by evaluating and gleaning information from the Gradle project.
 
@@ -143,7 +143,7 @@
 <details>
   <summary><b>How to Refresh Gradle Provided Data in Intellij</b></summary>
 
-  <details><summary><i><b>Context</b></i></summary>
+  <details><summary><i>Context</i></summary>
 
   Each time a piece of Gradle project provided data changes, the IDE will need to import those changes for them to have any effect on the IDE.  For IDE projects that are already linked to a Gradle project, this process is usually called refresh or sync.
   </details>
@@ -167,7 +167,7 @@
   <summary><b>How to Refresh Gradle Dependencies Manually in Intellij</b></summary>
 
   <details>
-    <summary><i><b>Context</b></i></summary>
+    <summary><i>Context</i></summary>
 
     Usually all that is necessary is to [sync the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij), but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
 
@@ -245,7 +245,7 @@
   <summary><b>How to Override a Starter Resource</b></summary>
 
   <details>
-    <summary><i><b>Context</b></i></summary>
+    <summary><i>Context</i></summary>
 
     Resource packs are nothing more than directories.
 
