@@ -1,5 +1,5 @@
 ```kotlin
-val fB = framebuffer(200, 100)
+val fB = own(framebuffer(200, 100))
 fB.drawTo {
     clearAndReset(Color.BLACK)
     glState.setTexture(glState.whitePixel)
