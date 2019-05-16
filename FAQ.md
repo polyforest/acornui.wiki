@@ -95,7 +95,7 @@
   <details>
     <summary><i>Context</i></summary>
 
-    Global Gradle properties affect **all** projects on the machine.  As such this only needs to be done once per machine. See [Gradle Documentation](https://docs.gradle.org/current/userguide/build_environment.html) for more information.
+> Global Gradle properties affect **all** projects on the machine.  As such this only needs to be done once per machine. See [Gradle Documentation](https://docs.gradle.org/current/userguide/build_environment.html) for more information.
   </details>
 
   **To setup Gradle's global properties:**
@@ -123,11 +123,11 @@
   <details>
     <summary><i>Context</i></summary>
 
-    In order for users to be able to use Gradle with an IDE project, the IDE must import and link the Gradle project.  When a Gradle project is imported, the IDE populates various settings, Project Structure, etc by evaluating and gleaning information from the Gradle project.
-
-    It also makes the Gradle Tool Window available _(see [Refreshing Gradle Provided Data](#how-to-refresh-gradle-provided-data-in-intellij) for a screenshot)_.  When a user runs a task from this window directly, Gradle will always be the runner, regardless of the [build action delegation setting](#how-to-configure-gradle-delegation-settings).
-
-    Importing a Gradle project links the IDE project with the Gradle project which basically means now the IDE will remember all of the settings derived from Gradle, and make the Gradle Tool Window available automatically when the IDE project is re-opened.
+> In order for users to be able to use Gradle with an IDE project, the IDE must import and link the Gradle project.  When a Gradle project is imported, the IDE populates various settings, Project Structure, etc by evaluating and gleaning information from the Gradle project.
+>
+> It also makes the Gradle Tool Window available _(see [Refreshing Gradle Provided Data](#how-to-refresh-gradle-provided-data-in-intellij) for a screenshot)_.  When a user runs a task from this window directly, Gradle will always be the runner, regardless of the [build action delegation setting](#how-to-configure-gradle-delegation-settings).
+>
+> Importing a Gradle project links the IDE project with the Gradle project which basically means now the IDE will remember all of the settings derived from Gradle, and make the Gradle Tool Window available automatically when the IDE project is re-opened.
   </details>
 
   **To import/link a Gradle project:**
@@ -145,9 +145,10 @@
 <details>
   <summary><b><a name="how-to-refresh-gradle-provided-data-in-intellij"></a>How to Refresh Gradle Provided Data in Intellij</b></summary>
 
-  <details><summary><i>Context</i></summary>
+  <details>
+    <summary><i>Context</i></summary>
 
-  Each time a piece of Gradle project provided data changes, the IDE will need to import those changes for them to have any effect on the IDE.  For IDE projects that are already linked to a Gradle project, this process is usually called refresh or sync.
+> Each time a piece of Gradle project provided data changes, the IDE will need to import those changes for them to have any effect on the IDE.  For IDE projects that are already linked to a Gradle project, this process is usually called refresh or sync.
   </details>
 
   **To sync Gradle changes to the IDE:**
@@ -159,9 +160,9 @@
   <details>
     <summary><i><b>Note!</b></i></summary>
 
-    _Many actions cause Gradle project refresh/sync to run automatically and most developers won't need to do this manually in the course of normal iteration._
-
-    _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
+> _Many actions cause Gradle project refresh/sync to run automatically and most developers won't need to do this manually in the course of normal iteration._
+>
+> _**However**, if a developer alters build code or they add a new module, they should refresh the Gradle project so the IDE can be aware of new dependencies or other things that can affect the IDE's JVM compilation.  JS would be unaffected as Gradle handles JS compilation_
     </details>
   </details>
 </details>
@@ -172,9 +173,9 @@
   <details>
     <summary><i>Context</i></summary>
 
-    Usually all that is necessary is to [sync the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij), but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
-
-    On some projects, syncing the entire project can be costly because the entire build must be evaluated by Gradle and the IDE instead of just the dependencies.
+> Usually all that is necessary is to [sync the Gradle project](#how-to-refresh-gradle-provided-data-in-intellij), but sometimes code shows up red in the editor after certain actions and a sync will not cut it.
+>
+> On some projects, syncing the entire project can be costly because the entire build must be evaluated by Gradle and the IDE instead of just the dependencies.
   </details>
 
   **To refresh dependencies manually, just select `Refresh dependencies` from the the right-click drop-down menu off of the root node in the Gradle Tool Window:**
@@ -262,13 +263,13 @@
   <details>
     <summary><i>Context</i></summary>
 
-    Resource packs are nothing more than directories.
-
-    For reference, check out all of the available starter resource packs [here](https://github.com/polyforest/acornui/tree/master/skins/)
-
-    During a build that has opted to use starter resources, all of the files found in the `resources` subdirectory of the pack are merged with the app's resources.
-
-    If there's a conflict on a file by file basis, app resources win out over starter resources and platform specific resources win out over common resources for their respective target builds.
+> Resource packs are nothing more than directories.
+>
+> For reference, check out all of the available starter resource packs [here](https://github.com/polyforest/acornui/tree/master/skins/)
+>
+> During a build that has opted to use starter resources, all of the files found in the `resources` subdirectory of the pack are merged with the app's resources.
+>
+> If there's a conflict on a file by file basis, app resources win out over starter resources and platform specific resources win out over common resources for their respective target builds.
   </details>
 
   **To override an individual resource**, simply create a file with the same name in the same location relative to the resources subdirectory within the pack, but instead within one of the app's resource directories.  It's best illustrated by example.
