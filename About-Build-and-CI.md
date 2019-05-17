@@ -36,7 +36,8 @@ Acorn UI build...
 * _**allows for**_ CI/CD/automation server integration via the command line
 * _**allows for**_ publishing/consuming artifacts to/from artifact repositories
 * _**does not** provide_ environment/machine provisioning
-* _**does not** provide_ general build environment bootstrapping, but it does bootstrap all tools used inside Gradle tasks on demand (e.g. if your automation gets the code in the right place, the build shouldn't fail because it, say, was expecting to be able to use Node for a task you requested Gradle to run)
+* _**does not** provide_ general build environment bootstrapping, but it does bootstrap all tools used inside Gradle tasks on demand  
+  _(e.g. if your automation gets the code in the right place, the build shouldn't fail because it, say, was expecting to be able to use Node for a task you requested Gradle to run)_
 * _**does not** provide_ code or artifact deployment (to build machine or environments)
 
 \* This section uses the following terms/phrases...
