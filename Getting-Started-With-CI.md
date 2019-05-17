@@ -49,7 +49,7 @@ Acorn UI and Acorn UI build artifacts are not available from public artifact rep
 <details>
   <summary><i>Footnotes</i></summary>
 
-\* The easiest way to use Gradle is to allow it to download and manage dependencies for you by retrieving them from an artifact repository (e.g. locally stored on file system, internally hosted repo on a network or managed environment, or from a public repository such as Maven Central or JCenter). published to an accessible artifact repository a la public repos such as Maven Central and JCenter or internal repos, forked libraries with heavy modifications that can't be contributed upstream, etc.
+\* Two common scenarios are when needing to support heavily modified forked libraries that **can't** be published or simply if the artifact is not yet available from a repository (e.g. locally stored on file system, internally hosted repo on a network or managed environment, or from a public repository such as Maven Central or JCenter).  The easiest way to use Gradle is to allow it to download and manage dependencies for you by retrieving them from an artifact repository.
 
 \** Although this is by no means the most efficient method of solving this problem, it's the easiest and most self-contained.  Developers are more than welcome to host their own artifact repositories to help speed up the build process in certain scenarios or comply with organizational security requirements, but doing so is out of the scope of this documentation.
 </details>
