@@ -54,3 +54,4 @@ Please see app project's documentation to see if it uses starter resources._
 # Supplemental Reading
 
 - [Working In the Dev Environment] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
+[test](images)
