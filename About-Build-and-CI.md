@@ -18,10 +18,10 @@ Acorn UI build is meant to ease development and CI pipelines and get developers 
 > Sometimes CI is overkill or not possible because of various constraints.  Acorn UI build **does not yet** guarantee total portability, but it currently favors implementation options that acknowledge a developer might be using CI tasks from their development environment, a shared environment, or simply one that isn't easy to setup/tear down (i.e. platform agnostic solutions are favored where possible, cross-platform solutions are strived for where agnostic solutions are unavailable, and Acorn UI build favors isolating solutions that do not pollute things such as global Node installations, and it does bootstrapping of all tools used in Gradle run tasks on demand)
 
 ### Not Reproducible Builds
-Currently, Acorn UI builds do not provide out of the box configuration to make builds reproducible.  This pretty much means that some non-deterministic aspects of the build process even if it was provided all of the same inputs (i.e. non-md5checksum equivalent).
+> Currently, Acorn UI builds do not provide out of the box configuration to make builds reproducible.  This pretty much means that some non-deterministic aspects of the build process even if it was provided all of the same inputs (i.e. non-md5checksum equivalent).
 
 ### Not Fully Cross-Platform Build Environments
-While dev environments are currently guaranteed to be compatible with Windows and macOS (*nix distros untested), Acorn UI build might try to do things like setup Node via platform specific ways (e.g. `wget`) and does not run in a container.
+> While dev environments are currently guaranteed to be compatible with Windows and macOS (*nix distros untested), Acorn UI build might try to do things like setup Node via platform specific ways (e.g. `wget`) and does not run in a container.
 
 ## Responsibility
 
