@@ -111,7 +111,7 @@ Please consult the following table for invoking the Gradle wrapper on a particul
 
 ## Available Tasks
 
-For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.  All Gradle Wrapper commands should use the root Gradle project directory as the working directory.
+For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.  All Gradle Wrapper commands should use the root Gradle project directory as the working directory (see [the code example comments for info on how to determine this](#build-artifacts)).
 
 | Goal | CLI Command | Output Location(s) |
 |---|---|---|
