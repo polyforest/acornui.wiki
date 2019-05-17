@@ -4,10 +4,10 @@ The prime example for getting started targets building the webgl backed web app 
 
 1. [Ensure build machine requirements](About-Build-and-CI#build-machine-requirements)
 2. [Deploy](#deploy-required-code) code required for the build machine/environment
-3. [Build](#build-dependent-artifacts) dependency artifacts
-4. [Build](#build-target-artifacts) desired app target**
-5. [Deploy](#deploy-artifacts) the artifacts
-\** If you don't want to build something, this is a good step to substitute any task as Gradle will automatically trigger dependent tasks to run.
+3. [Build](#build-artifacts) artifacts and/or run specific tasks**
+4. [Deploy](#deploy-artifacts) the artifacts
+
+\** Also If you don't want to build something, this is a good step to substitute any task as Gradle will automatically trigger dependent tasks to run.
 
 ## Deploy Required Code
 
@@ -60,29 +60,37 @@ _or run any [available task](#available-tasks)_
 
 Build and publish to the machine's local Maven repository  
       
-       ```bash
-       /**
-        * By Acorn UI and Gradle convention, the "root Gradle project directory" is also the project's directory.
-        * For unconventional projects, look for the topmost settings.gradle.kts script within the project directory.
-        * That is the "root Gradle project directory"
-        *
-        * For example, acornui-gradle-plugin follows convention, so it's Gradle root is -> <base-path>/acornui-gradle-plugin
-        **/
-       
-       cd <any-base-path>/acornui-gradle-plugin && ./gradlew clean publishToMavenLocal && cd <any-base-path>/acornui && ./gradlew clean publishToMavenLocal && cd <any-base-path>/$APP_PROJECT_DIRECTORY && ./gradlew clean app:populateWebDirectory
-       
-       ```
+```bash
+// By Acorn UI and Gradle convention, the "root Gradle project directory" is also the project's directory.
+// For unconventional projects, look for the topmost settings.gradle.kts script within the project directory.
+// That is the "root Gradle project directory"
+//
+// For example, acornui-gradle-plugin follows convention, so it's Gradle root is ->
+//     <base-path>/acornui-gradle-plugin
 
-The last command in the example could easily parametrize all of the task listing fragment to provide a hook for multiple tasks in a row by simply capturing all of it as a single variable.  By default, Gradle runs the space delimited list of requested commands in serial in the order they appear as arguments.
+// Just for display.  Contains newlines.
+cd <any-base-path>/acornui-gradle-plugin && ./gradlew clean publishToMavenLocal 
+  && 
+cd <any-base-path>/acornui && ./gradlew clean publishToMavenLocal 
+  && 
+cd <any-base-path>/$APP_PROJECT_DIRECTORY && ./gradlew clean app:populateWebDirectory
 
-For instance, the last bash command above equates to instructing the Gradle wrapper to first run the `clean` task and then run the `populateWebDirectory` task on the `app` Gradle subproject all within the same Gradle jvm instance.
+// For copying/editing to adapt.  Does not contain newlines
+cd <any-base-path>/acornui-gradle-plugin && ./gradlew clean publishToMavenLocal && cd <any-base-path>/acornui && ./gradlew clean publishToMavenLocal && cd <any-base-path>/$APP_PROJECT_DIRECTORY && ./gradlew clean app:populateWebDirectory
+```
+
+The last bash command above equates to the Gradle wrapper running the `clean` task first, then the `populateWebDirectory` task on the `app` Gradle subproject all within the same Gradle jvm instance.*
+
+One thing of note is that this command could easily be parametrized like `./gradlew $TASK_HOOK` to allow for one or multiple commands in different CI jobs.  See the [Gradle command line task execution documentation](https://docs.gradle.org/current/userguide/command_line_interface.html#sec:command_line_executing_tasks) for more details on just what Gradle can do and how multiple tasks in a single Gradle command are run.
+
+\* This behavior might be different depending on how Gradle is configured or what kinds of features Gradle develops.
 
 ## Deploy Artifacts
 
 Acorn UI currently does not provide any automated mechanisms for deploying artifacts or packaging, installing, etc JVM applications (fatjar or otherwise).
 
-JS  -> produces a directory of flat files suitable for deployment to a web server
-JVM -> by default, non-fat jars are produced in each module's build directory
+- JS  -> produces a directory of flat files suitable for deployment to a web server
+- JVM -> by default, non-fat jars are produced in each module's build directory
 
 Looking for where these are and what tasks produce them? Check out the section on [available tasks](#available-tasks).
 
@@ -91,7 +99,7 @@ Looking for where these are and what tasks produce them? Check out the section o
 
 # Reference
 
-### Gradle Wrapper
+## Gradle Wrapper
 
 All CLI commands use the Gradle wrapper.  This means that build machines do not require to be bootstrapped with a Gradle installation!
 
@@ -101,8 +109,9 @@ Please consult the following table for invoking the Gradle wrapper on a particul
 |-------------------------------|----------------------------|
 | `gradlew.bat <task commands>` | `./gradlew <task command>` |
 
-### Available Tasks
-For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.  All gradle commands should be run from `Kapali/Application/Frontend/`.
+## Available Tasks
+
+For documentation simplicity, all CLI commands use the *nix Gradle wrapper invocation and assume the app module has not been renamed.  All Gradle Wrapper commands should use the root Gradle project directory as the working directory.
 
 | Goal | CLI Command | Output Location(s) |
 |---|---|---|
@@ -112,7 +121,8 @@ For documentation simplicity, all CLI commands use the *nix Gradle wrapper invoc
 
 \* Not implemented but planned
 
-#### Goal Addendum
+### Goal Addendum
+
 **Build a fat jar** - Performs a clean, then builds a self-executing jar that contains all source dependencies and prepares a working directory of resources to be used with it at runtime.  **Does not** set execution rights necessary for the target platform (e.g. chmod).
 
 **Build development JS** - Performs a clean and then builds directory of processed dev sources and resources suitable for deployment to a web server.
