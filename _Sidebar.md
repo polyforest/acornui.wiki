@@ -2,6 +2,7 @@
  * [[Overview|Home]]
  * **Developer's Guide**
    * [[Getting Started]]
+   * [[CI]]
    * [[Building Views]]
    * Acorn UI Architecture
      * [[Application]]
