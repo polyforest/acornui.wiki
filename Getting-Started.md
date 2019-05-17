@@ -38,14 +38,14 @@ TBD
 ## Open Pre-Existing App Project
 
 1. [Clone Acorn UI](https://github.com/polyforest/acornui.git)*  
-    `git clone https://github.com/polyforest/acornui.git`
-2. [Setup global Gradle properties](./FAQ#how-to-setup-global-gradle-properties)*
+   `git clone https://github.com/polyforest/acornui.git`
+2. [Setup global Gradle properties](FAQ#how-to-setup-global-gradle-properties)*
 3. Clone the app's repo
 4. Open the project in Intellij IDEA  
    _(File > Open... > select the app's root directory)_
-5. [Make sure the project is configured correctly](./FAQ#how-to-configure-the-project-structure-in-intellij)  
-6. Configure the app project to [use starter resources](./FAQ#what-are-starter-resources)*
-7. [Link the IDE project to Gradle](./FAQ#how-to-import-a-gradle-project)
+5. [Make sure the project is configured correctly](FAQ#how-to-configure-the-project-structure-in-intellij)  
+6. Configure the app project to [use starter resources](FAQ#what-are-starter-resources)*
+7. [Link the IDE project to Gradle](FAQ#how-to-import-a-gradle-project)
 8. [Set Intellij Project settings to **not** delegate build actions to Gradle](FAQ#how-to-configure-gradle-delegation-settings)
 
 _\* **Optional** - Only required if app uses starter resources and only required once per machine.  
@@ -53,5 +53,8 @@ Please see app project's documentation to see if it uses starter resources._
 
 # Supplemental Reading
 
-- [Working In the Dev Environment] - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
-[test](images)
+- [Working In the Development Environment](Working-In-the-Dev-Environment) - How do I do basic things like run the JVM app?  What is responsible for what in the build process when I do run the app?
+- [FAQ](FAQ) - The [build section](FAQ#build---general) holds a lot of one-off reference documentation breaking down common IDE+Gradle configuration tasks.  Some highly recommended, but optional entries are listed below:
+  - [How to enable dependency auto-reloading in Intellij](FAQ#how-to-auto-re-load-dependencies-as-intellij-detects-differences)
+  - [How to turn on easy access to buried tasks in the Gradle Tool window](FAQ#how-to-show-inherited-tasks-from-sub-projects-in-gradle-tool-window)
+- [Getting Started With CI](Getting-Started-With-CI) - Provides a quick reference for critical information when integrating CI into an Acorn UI app project.
