@@ -28,6 +28,7 @@
        ....
    * [[Fonts]]
    * [[Style Guide]]
+   * [[FAQ|Developer FAQ]]
  * [[Roadmap]]
  * [[Support]]
 
