@@ -12,14 +12,14 @@ Unlike traditional web development, you have pixel-perfect control over your con
 
 ### Examples
 
-<a href="http://text.acornui.com">![Text Demo](images/textDemoThumb.jpg "Text Demo")</a>\
-[Text Demo](http://text.acornui.com) - [(Source)](https://github.com/polyforest/text-demo)
+<a href="http://demos.acornui.com/text-demo/build/wwwProd/">![Text Demo](images/textDemoThumb.jpg "Text Demo")</a>\
+[Text Demo](http://demos.acornui.com/text-demo/build/wwwProd/) - [(Source)](https://github.com/polyforest/acornui-demos)
 
-<a href="http://datagrid.acornui.com">![Data Grid Demo](images/datagridDemoThumb.jpg "Data Grid Demo")</a>\
-[Data Grid Demo](http://datagrid.acornui.com) - [(Source)](https://github.com/polyforest/datagrid-demo)
+<a href="http://demos.acornui.com/datagrid-demo/build/wwwProd/">![Data Grid Demo](images/datagridDemoThumb.jpg "Data Grid Demo")</a>\
+[Data Grid Demo](http://demos.acornui.com/datagrid-demo/build/wwwProd/) - [(Source)](https://github.com/polyforest/acornui-demos)
 
-<a href="http://spine.acornui.com">![Spine Demo](images/spineDemoThumb.jpg "Spine Demo")</a>\
-[Spine Demo](http://spine.acornui.com) - [(Source)](https://github.com/polyforest/spine-demo)
+<a href="http://demos.acornui.com/spine-demo/build/wwwProd/">![Spine Demo](images/spineDemoThumb.jpg "Spine Demo")</a>\
+[Spine Demo](http://demos.acornui.com/spine-demo/build/wwwProd/) - [(Source)](https://github.com/polyforest/acornui-demos)
 
 ### Other Resources
 [Kotlin API Docs](https://www.acornui.com/docs)
