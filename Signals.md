@@ -35,11 +35,11 @@ fun main2() {
     s.value = 4 // no print
 }
 
-private fun changedCallback(old: Int, new: Int) {
-    println("Changed from: $old to $new")
+private fun changedCallback(event: ChangeEvent) {
+    println("Changed from: ${event.oldData} to ${event.newData}")
 }
 
-private fun changedCallback2(old: Int, new: Int) {
+private fun changedCallback2(event: ChangeEvent) {
     println("Another changed handler")
 }
 
