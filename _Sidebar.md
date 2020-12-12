@@ -16,10 +16,6 @@
      * [[Layout]]
      * [[Styling]]
      * [[Animation]]     
-   * [[Managers]]
-     * [[Interactivity Manager]]
-     * [[Focus Manager]]
-     * [[Pop-up Manager]]
    * Components
      * [[Button]]
      * [[Calendar]]
