@@ -1,6 +1,6 @@
 [Signals](https://acornui.com/docs/com.acornui.signal/index.html) are one of the ways Acorn UI accomplishes an [[Observer Pattern|Observer Patterns]].  
 
-Signals in Acorn UI are based off the [Signals and Slots](https://en.wikipedia.org/wiki/Signals_and_slots) paradigm from Qt. A Signal has a list of callback handlers, and those handlers are invoked with the type-checked arguments provided in the signal's `dispatch()`.
+Signals in Acorn UI are based off the [Signals and Slots](https://en.wikipedia.org/wiki/Signals_and_slots) paradigm from Qt. A Signal has a list of callback handlers, and those handlers are invoked with the type-checked event provided in the signal's `dispatch(event)`.
 
 A simple example of a Signal representing a change event on an object.
 
