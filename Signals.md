@@ -81,5 +81,4 @@ class Sample(owner: Context) : ContextImpl(owner) {
 ```
 The changing and changed events are separated to avoid complexity with priority and ordering. For example an observer that wants to perform an update after `value` has changed should not need to ensure that its handler priority is lower than other handlers that may invoke `preventDefault()`.
   
-* It is a good practice to dispose a Signal when the containing class is disposed.
-* This happens automatically if using the `signal` dsl within a class that implements `Owner`. (In this example ContextImpl)
+NB: It is a good practice to dispose a Signal when the containing class is disposed. This happens automatically if using the `signal` dsl within a class that implements `Owner`. (In this example ContextImpl)
