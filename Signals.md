@@ -24,14 +24,14 @@ fun main() {
     s.value = 3 // prints "Changed from: 0 to 3"
 }
 
-// It is also possible to remove handlers.
+// It is also possible to remove handlers by the disposable handle returned by `listen`.
 
 fun main2() {
     val s = Sample()
-    s.changed.listen(::changedCallback)
+    val changedSub = s.changed.listen(::changedCallback)
     s.changed.once(::changedCallback2)
     s.value = 3 // prints "Changed from: 0 to 3" then prints "Another changed handler" and removes the `changedCallback2` handler.
-    s.changed.remove(::changedCallback)
+    changedSub.dispose()
     s.value = 4 // no print
 }
 
