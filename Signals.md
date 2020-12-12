@@ -6,26 +6,20 @@ A simple example of a Signal representing a change event on an object.
 
 ```kotlin
 
-class Sample : Disposable {
+class Sample(owner: Context) : ContextImpl(owner) {
 
-    private val _changed = Signal2<Int, Int>()
-    val changed = _changed.asRo()
+    val changed = signal<ChangeEvent<Int>>()
 
     var value by observable(0) {
         prop, old, new ->
-        _changed.dispatch(old, new)
-    }
-    
-    override fun dispose() {
-        _changed.dispose()
+        changed.dispatch(ChangeEvent(old, new))
     }
 }
 
 fun main() {
     val s = Sample()
-    s.changed.add {
-        old, new ->
-        println("Changed from: $old to $new")
+    s.changed.listen { e ->
+        println("Changed from: ${e.oldData} to ${e.newData}")
     }
     s.value = 3 // prints "Changed from: 0 to 3"
 }
@@ -34,9 +28,9 @@ fun main() {
 
 fun main2() {
     val s = Sample()
-    s.changed.add(::changedCallback)
-    s.changed.addOnce(::changedCallback2) // 
-    s.value = 3 // prints "Changed from: 0 to 3" "Another changed handler" 
+    s.changed.listen(::changedCallback)
+    s.changed.once(::changedCallback2)
+    s.value = 3 // prints "Changed from: 0 to 3" then prints "Another changed handler" and removes the `changedCallback2` handler.
     s.changed.remove(::changedCallback)
     s.value = 4 // no print
 }
@@ -56,8 +50,8 @@ private fun changedCallback2(old: Int, new: Int) {
 * A Signal may not be dispatched while it's currently dispatching.
 * A Signal may remove a handler from a handler (including itself).
 * A Signal may add another handler from a handler.
-* Handlers added from a handler will be invoked on that same dispatch.
-* Handlers removed from a handler will not be invoked on that same dispatch (if they weren't already).
+* If a handler is added within a handler, the new handler will NOT be invoked in the current dispatch.
+* If a handler is removed within a handler, the removed handler will not be invoked in the current dispatch (unless it already was).
 
 ## Tips
 
@@ -67,37 +61,24 @@ Example:
 
 ```kotlin
 
-class Sample(owner: Owned) : OwnedImpl(owner) {
+class Sample(owner: Context) : ContextImpl(owner) {
 
-    private val cancel = Cancel()
-    private val _changing = own(Signal3<Int, Int, Cancel>())
-    val changing = _changing.asRo()
+    val changing = signal<DataChangeEvent<Int>>())
 
-    private val _changed = own(Signal2<Int, Int>())
-    val changed = _changed.asRo()
+    val changed = signal<DataChangeEvent<Int>>())
 
-    private var _value = 0
-    var value: Int
-        get() = _value
+    var value: Int = 0
         set(value) {
-            val old = _value
-            _changing.dispatch(old, value, cancel.reset())
-            if (!cancel.canceled) {
-                _value = value
-                _changed.dispatch(old, value)
+            if (field == value) return
+            val e = ChangeEvent(field, value)
+            changing.dispatch(e)
+            if (!e.defaultPrevented) {
+                field = value
+                changed.dispatch(e)
             }
         }
 }
 ```
   
 * It is a good practice to dispose a Signal when the containing class is disposed.
-* Any `Disposable` object can be auto-disposed if the class implements Owned by using the `own()` method.
-```kotlin
-class Sample(owner: Owned) : OwnedImpl(owner) {
-
-    // Auto-disposes _changed when Sample is disposed.
-    private val _changed = own(Signal2<Int, Int>())
-    val changed = _changed.asRo()
-    
-}
-```
+* This happens automatically if using the `signal` dsl within a class that implements `Owner`. (In this example ContextImpl)
