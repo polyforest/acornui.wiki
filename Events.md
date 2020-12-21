@@ -14,7 +14,7 @@ import com.acornui.input.clicked
 
 Event signals have the benefits of:
 
-* Being strongly typed
+* Being strongly typed.
 * Can be used in binding expressions.  (E.g. `bind(dataChanged or input) { ... }`)
 * `listen` returns a handle for unsubscribing.
 * Can be part of an API.
